@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T00:24:38.643Z",
+  "updatedAt": "2026-12-26T00:18:13.662Z",
   "region": "JP",
   "categories": [
     "話題",
@@ -12,13 +12,54 @@
   ],
   "games": [
     {
+      "id": "steam-2916700",
+      "appId": 2916700,
+      "kind": "game",
+      "title": "進撃の巨人３",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916700/ce59c2a6e8cd9aeccff39ef44ba4927ae26219ec/header_japanese.jpg?t=1798160410",
+      "steamUrl": "https://store.steampowered.com/app/2916700/",
+      "releaseDate": "2026年12月9日",
+      "comingSoon": false,
+      "originalPrice": 9680,
+      "currentPrice": 9680,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "saleEndsAt": null,
+      "offerType": null,
+      "reviewLabel": null,
+      "reviewCount": null,
+      "positivePercent": null,
+      "reviewScope": "全言語・全購入種別",
+      "genres": [
+        "アクション"
+      ],
+      "tags": [],
+      "supportedLanguages": "英語, フランス語, イタリア語, ドイツ語, スペイン語 - スペイン, 中国語（簡体字）, 中国語（繁体字）, 日本語 * , 韓国語 * フル音声対応言語",
+      "japaneseSupported": true,
+      "description": "物語を最初から最後まで体験できる、ゲーム「進撃の巨人」シリーズの集大成です。立体機動アクションもさらに進化。シリーズ最高峰の爽快でスタイリッシュなアクションをお楽しみください。",
+      "aiSummary": null,
+      "categories": [
+        "話題"
+      ],
+      "groups": [
+        "top_sellers"
+      ],
+      "ranks": {
+        "top_sellers": 1
+      },
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "detailsFetchedAt": "2026-12-26T00:18:13.662Z",
+      "reviewsFetchedAt": null,
+      "reviewStatus": "unavailable"
+    },
+    {
       "id": "steam-1245620",
       "appId": 1245620,
       "kind": "game",
       "title": "ELDEN RING",
       "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
       "steamUrl": "https://store.steampowered.com/app/1245620/",
-      "releaseDate": "2022年2月25日",
+      "releaseDate": "2022年2月24日",
       "comingSoon": false,
       "originalPrice": 9240,
       "currentPrice": 6006,
@@ -49,26 +90,26 @@
       ],
       "ranks": {
         "specials": 1,
-        "top_sellers": 4
+        "top_sellers": 5
       },
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "detailsFetchedAt": "2026-12-25T00:24:38.643Z",
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "detailsFetchedAt": "2026-12-26T00:18:13.662Z",
       "reviewsFetchedAt": null,
       "reviewStatus": "unavailable"
     },
     {
-      "id": "steam-5664190",
-      "appId": 5664190,
+      "id": "steam-5188910",
+      "appId": 5188910,
       "kind": "game",
-      "title": "花园玩具守护者",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5664190/538dfa7b7f26ca470097e9e98ef68b22ddbd6889/header.jpg?t=1798157079",
-      "steamUrl": "https://store.steampowered.com/app/5664190/",
-      "releaseDate": "2026年12月24日",
+      "title": "Mokkoji",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5188910/d7e931814198570b321e1f6fbb7c5f4bb0ab7ae2/header.jpg?t=1798243206",
+      "steamUrl": "https://store.steampowered.com/app/5188910/",
+      "releaseDate": "2026年12月25日",
       "comingSoon": false,
-      "originalPrice": 281,
-      "currentPrice": 210,
+      "originalPrice": 705,
+      "currentPrice": 634,
       "currency": "JPY",
-      "discountPercent": 25,
+      "discountPercent": 10,
       "saleEndsAt": null,
       "offerType": "discount",
       "reviewLabel": null,
@@ -76,13 +117,14 @@
       "positivePercent": null,
       "reviewScope": "全言語・全購入種別",
       "genres": [
+        "カジュアル",
         "インディー",
-        "ストラテジー"
+        "シミュレーション"
       ],
       "tags": [],
-      "supportedLanguages": "中国語（簡体字）",
-      "japaneseSupported": false,
-      "description": "Defend a tiny backyard in a tower defense game with factory automation. Command toy soldiers, reclaim plastic with drones, and assemble parts for new defenses. Take direct control of turrets through 50 campaign chapters or hold out in endle",
+      "supportedLanguages": "英語, 日本語, 韓国語, ロシア語, 中国語（簡体字）",
+      "japaneseSupported": true,
+      "description": "雨音や焚き火の音に癒やされながら、のんびり過ごせるお部屋づくりゲーム。お気に入りの家具で寝室からキッチンまで自分だけのお部屋を飾り、ピアノやギターの演奏も楽しめます。フレンドを招待してチャットやボイスチャットでおしゃべりしたり、ゲストブックに絵やメッセージを残したりできます。自分で描いた絵からアイテムを作ることもできます。",
       "aiSummary": null,
       "categories": [
         "新作",
@@ -94,23 +136,23 @@
       "ranks": {
         "new_releases": 1
       },
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "detailsFetchedAt": "2026-12-25T00:24:38.643Z",
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "detailsFetchedAt": "2026-12-26T00:18:13.662Z",
       "reviewsFetchedAt": null,
       "reviewStatus": "unavailable"
     },
     {
-      "id": "steam-4150720",
-      "appId": 4150720,
+      "id": "steam-5783210",
+      "appId": 5783210,
       "kind": "game",
-      "title": "PUKEY GODDESS SHOT TRICK",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/fb0f0f178d83fba603c7ace2964ab74f88a41ee2/header_japanese.jpg?t=1797536596",
-      "steamUrl": "https://store.steampowered.com/app/4150720/",
-      "releaseDate": "2026年12月8日",
-      "comingSoon": false,
-      "originalPrice": 666,
-      "currentPrice": 666,
-      "currency": "JPY",
+      "title": "Cursor Premier",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783210/93ee4d204047b045ca9a0e773457d74a28dd6632/header.jpg?t=1797046919",
+      "steamUrl": "https://store.steampowered.com/app/5783210/",
+      "releaseDate": "2026年12月25日",
+      "comingSoon": true,
+      "originalPrice": null,
+      "currentPrice": null,
+      "currency": null,
       "discountPercent": 0,
       "saleEndsAt": null,
       "offerType": null,
@@ -119,26 +161,25 @@
       "positivePercent": null,
       "reviewScope": "全言語・全購入種別",
       "genres": [
-        "アドベンチャー",
-        "カジュアル",
-        "インディー"
+        "デザイン & イラストレーション",
+        "ユーティリティ"
       ],
       "tags": [],
-      "supportedLanguages": "英語, 中国語（簡体字）, 日本語 * , フランス語, イタリア語, ドイツ語, スペイン語 - スペイン, スペイン語－ラテンアメリカ, タイ語, トルコ語, ポルトガル語－ブラジル, ポーランド語, ロシア語, 中国語（繁体字）, 韓国語 * フル音声対応言語",
+      "supportedLanguages": "英語, フランス語, ドイツ語, スペイン語 - スペイン, 日本語, 韓国語, ポーランド語, ポルトガル語－ブラジル, ロシア語, 中国語（簡体字）, 中国語（繁体字）, トルコ語",
       "japaneseSupported": true,
-      "description": "あなたを殺したいほど愛している悪魔と繰り広げる、魂を吐くか吐かせるかのロシアンルーレット飲みサバイバル。酔うほどにルールを逸脱し、死ぬほど愉しいワンナイトを味わうのだ。",
+      "description": "Windowsカーソルを自由にデザインし、17種類の役割をそろえた完全なセットを共有可能なインストーラーとして書き出せます。形状、質感、アニメーションを調整し、統一感のあるスタイルを探して実際のサイズで比較できます。",
       "aiSummary": null,
       "categories": [
-        "話題"
+        "新作"
       ],
       "groups": [
-        "top_sellers"
+        "coming_soon"
       ],
       "ranks": {
-        "top_sellers": 2
+        "coming_soon": 1
       },
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "detailsFetchedAt": "2026-12-25T00:24:38.643Z",
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "detailsFetchedAt": "2026-12-26T00:18:13.662Z",
       "reviewsFetchedAt": null,
       "reviewStatus": "unavailable"
     },
@@ -181,41 +222,43 @@
         "specials": 2,
         "top_sellers": 3
       },
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "detailsFetchedAt": "2026-12-25T00:24:38.643Z",
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "detailsFetchedAt": "2026-12-26T00:18:13.662Z",
       "reviewsFetchedAt": null,
       "reviewStatus": "unavailable"
     },
     {
-      "id": "steam-5407410",
-      "appId": 5407410,
+      "id": "steam-4810470",
+      "appId": 4810470,
       "kind": "game",
-      "title": "The Third Day: Resurrected",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5407410/18076bfcb6a25ecfba061cbe270e1702a80bdd2f/header.jpg?t=1798154709",
-      "steamUrl": "https://store.steampowered.com/app/5407410/",
-      "releaseDate": "2026年12月24日",
+      "title": "Once Apond a Time",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4810470/3d78612263294f54ed1f040af0158b0786146f84/header.jpg?t=1798242845",
+      "steamUrl": "https://store.steampowered.com/app/4810470/",
+      "releaseDate": "2026年12月25日",
       "comingSoon": false,
-      "originalPrice": 705,
-      "currentPrice": 705,
+      "originalPrice": 560,
+      "currentPrice": 476,
       "currency": "JPY",
-      "discountPercent": 0,
+      "discountPercent": 15,
       "saleEndsAt": null,
-      "offerType": null,
+      "offerType": "discount",
       "reviewLabel": null,
       "reviewCount": null,
       "positivePercent": null,
       "reviewScope": "全言語・全購入種別",
       "genres": [
         "アドベンチャー",
+        "カジュアル",
         "インディー"
       ],
       "tags": [],
-      "supportedLanguages": "英語, フランス語, イタリア語, ドイツ語, スペイン語 - スペイン * , 中国語（簡体字）, オランダ語, 日本語, ポーランド語, ポルトガル語－ポルトガル, ロシア語 * フル音声対応言語",
-      "japaneseSupported": true,
-      "description": "『The Third Day』は、ユーモアと風刺に満ちたストーリーの中で、真実を求めてイエスを導いていく、聖書を題材にしたSFアドベンチャーゲームです。",
+      "supportedLanguages": "英語 * * フル音声対応言語",
+      "japaneseSupported": false,
+      "description": "You crash down in a giant pond during a terrible storm. As you seek help for your broken wing, you'll meet new friends, explore the islands, and collect & craft items. Discover a heartfelt story about friendship and healing, all in a cosy 2",
       "aiSummary": null,
       "categories": [
-        "新作"
+        "新作",
+        "セール"
       ],
       "groups": [
         "new_releases"
@@ -223,19 +266,19 @@
       "ranks": {
         "new_releases": 2
       },
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "detailsFetchedAt": "2026-12-25T00:24:38.643Z",
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "detailsFetchedAt": "2026-12-26T00:18:13.662Z",
       "reviewsFetchedAt": null,
       "reviewStatus": "unavailable"
     },
     {
-      "id": "steam-5659450",
-      "appId": 5659450,
+      "id": "steam-4074240",
+      "appId": 4074240,
       "kind": "game",
-      "title": "満潮の日の灯台",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5659450/7313e8e142f3a1c41441014f5672afda1e398c92/header_japanese.jpg?t=1796429989",
-      "steamUrl": "https://store.steampowered.com/app/5659450/",
-      "releaseDate": "2026年12月24日",
+      "title": "Combo Smith",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4074240/0f66a0f4e038bed22f6546f52325a2cb2c57f2de/header.jpg?t=1797409012",
+      "steamUrl": "https://store.steampowered.com/app/4074240/",
+      "releaseDate": "2026年12月25日",
       "comingSoon": true,
       "originalPrice": null,
       "currentPrice": null,
@@ -248,13 +291,14 @@
       "positivePercent": null,
       "reviewScope": "全言語・全購入種別",
       "genres": [
-        "アドベンチャー",
-        "インディー"
+        "アクション",
+        "インディー",
+        "ストラテジー"
       ],
       "tags": [],
-      "supportedLanguages": "英語, 中国語（繁体字）, 日本語, 韓国語",
-      "japaneseSupported": true,
-      "description": "「満潮の夜、壊れた灯台が光る」――そんな都市伝説が残る汐見島。 記者・早瀬恒一は噂の真偽を確かめるため、島を訪れる。 限られた3日間で島を調査し、真相に迫る探索ミステリーADV。調査の進め方によって、物語は5つの結末へと分岐する。",
+      "supportedLanguages": "英語 * * フル音声対応言語",
+      "japaneseSupported": false,
+      "description": "Combo-Smith is a Strategy FPS game where you combine your current weapons to create better ones. Defeat the Opposing team by Creating Crazy Combo's that wipe them all out, The limit is your imagination.",
       "aiSummary": null,
       "categories": [
         "新作"
@@ -265,24 +309,24 @@
       "ranks": {
         "coming_soon": 2
       },
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "detailsFetchedAt": "2026-12-25T00:24:38.643Z",
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "detailsFetchedAt": "2026-12-26T00:18:13.662Z",
       "reviewsFetchedAt": null,
       "reviewStatus": "unavailable"
     },
     {
-      "id": "steam-814380",
-      "appId": 814380,
+      "id": "steam-1091500",
+      "appId": 1091500,
       "kind": "game",
-      "title": "Sekiro™: Shadows Die Twice - GOTY Edition",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
-      "steamUrl": "https://store.steampowered.com/app/814380/",
-      "releaseDate": "2019年3月21日",
+      "title": "サイバーパンク2077",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
+      "steamUrl": "https://store.steampowered.com/app/1091500/",
+      "releaseDate": "2020年12月9日",
       "comingSoon": false,
-      "originalPrice": 8360,
-      "currentPrice": 4180,
+      "originalPrice": 8778,
+      "currentPrice": 2633,
       "currency": "JPY",
-      "discountPercent": 50,
+      "discountPercent": 70,
       "saleEndsAt": "2027-01-04T18:00:00.000Z",
       "offerType": "discount",
       "reviewLabel": null,
@@ -290,13 +334,12 @@
       "positivePercent": null,
       "reviewScope": "全言語・全購入種別",
       "genres": [
-        "アクション",
-        "アドベンチャー"
+        "RPG"
       ],
       "tags": [],
-      "supportedLanguages": "英語 * , フランス語 * , イタリア語 * , ドイツ語 * , スペイン語 - スペイン * , 日本語 * , 韓国語, ポーランド語, ロシア語, 中国語（簡体字）, タイ語, 中国語（繁体字）, ポルトガル語－ブラジル * フル音声対応言語",
+      "supportedLanguages": "英語 * , フランス語 * , イタリア語 * , ドイツ語 * , スペイン語 - スペイン * , アラビア語, チェコ語, ハンガリー語, 日本語 * , 韓国語 * , ポーランド語 * , ポルトガル語－ブラジル * , ロシア語 * , 中国語（簡体字） * , スペイン語－ラテンアメリカ, タイ語, 中国語（繁体字）, トルコ語, ウクライナ語 * フル音声対応言語",
       "japaneseSupported": true,
-      "description": "隻腕の狼、戦国に忍ぶ。 史上最も血なまぐさい時代・戦国を舞台に、孤独な忍びの戦いを描くアクション・アドベンチャー。",
+      "description": "『サイバーパンク2077』――未来の巨大都市ナイトシティを舞台にしたオープンワールド・アクションアドベンチャーRPG",
       "aiSummary": null,
       "categories": [
         "セール"
@@ -307,22 +350,22 @@
       "ranks": {
         "specials": 3
       },
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "detailsFetchedAt": "2026-12-25T00:24:38.643Z",
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "detailsFetchedAt": "2026-12-26T00:18:13.662Z",
       "reviewsFetchedAt": null,
       "reviewStatus": "unavailable"
     },
     {
-      "id": "steam-5771780",
-      "appId": 5771780,
+      "id": "steam-5673730",
+      "appId": 5673730,
       "kind": "game",
-      "title": "Santa's Plush Sorter",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5771780/8aba39d63920a3407601d70dfa5a0b0124da75ee/header.jpg?t=1798151514",
-      "steamUrl": "https://store.steampowered.com/app/5771780/",
-      "releaseDate": "2026年12月24日",
+      "title": "Hentai Age Forest",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673730/db3e4703a2490ee1aa2147f93e5aa0388bd5bfea/header.jpg?t=1798242721",
+      "steamUrl": "https://store.steampowered.com/app/5673730/",
+      "releaseDate": "2026年12月25日",
       "comingSoon": false,
-      "originalPrice": 1150,
-      "currentPrice": 920,
+      "originalPrice": 140,
+      "currentPrice": 112,
       "currency": "JPY",
       "discountPercent": 20,
       "saleEndsAt": null,
@@ -332,12 +375,13 @@
       "positivePercent": null,
       "reviewScope": "全言語・全購入種別",
       "genres": [
-        "カジュアル"
+        "カジュアル",
+        "インディー"
       ],
       "tags": [],
-      "supportedLanguages": "英語, フランス語, ドイツ語, スペイン語 - スペイン, スペイン語－ラテンアメリカ, トルコ語, ポルトガル語－ブラジル, ポーランド語, ロシア語, 中国語（簡体字）, 中国語（繁体字）, 日本語, 韓国語",
-      "japaneseSupported": true,
-      "description": "3,456個の動物のぬいぐるみが山積みになったサンタの工房で、のんびり仕分けを楽しむ一人称の片づけゲーム。山をかき分けて144種の動物を見つけ出し、棚へ届けて全部そろえよう。",
+      "supportedLanguages": "英語 * , ポルトガル語－ポルトガル * , ロシア語 * , 中国語（簡体字） * * フル音声対応言語",
+      "japaneseSupported": false,
+      "description": "Aim from the heart of an ancient temple in Turtle Temple, a colourful single-player marble shooter. Swap colours, set off chain reactions and clear the track before the marbles reach the skull gate. Face six bosses across 24 levels and unlo",
       "aiSummary": null,
       "categories": [
         "新作",
@@ -349,19 +393,19 @@
       "ranks": {
         "new_releases": 3
       },
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "detailsFetchedAt": "2026-12-25T00:24:38.643Z",
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "detailsFetchedAt": "2026-12-26T00:18:13.662Z",
       "reviewsFetchedAt": null,
       "reviewStatus": "unavailable"
     },
     {
-      "id": "steam-4741510",
-      "appId": 4741510,
+      "id": "steam-5789790",
+      "appId": 5789790,
       "kind": "game",
-      "title": "だんじり野郎",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4741510/439d8561d2e11ae5f1507b49d21b57440e9608cc/header_japanese.jpg?t=1798084345",
-      "steamUrl": "https://store.steampowered.com/app/4741510/",
-      "releaseDate": "2026年12月24日",
+      "title": "The Rite of Quellath",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5789790/48ceb90ce266783333df3531d5a66fcfd57499a0/header.jpg?t=1797430751",
+      "steamUrl": "https://store.steampowered.com/app/5789790/",
+      "releaseDate": "2026年12月25日",
       "comingSoon": true,
       "originalPrice": null,
       "currentPrice": null,
@@ -374,14 +418,13 @@
       "positivePercent": null,
       "reviewScope": "全言語・全購入種別",
       "genres": [
-        "アクション",
-        "カジュアル",
-        "インディー"
+        "インディー",
+        "ストラテジー"
       ],
       "tags": [],
-      "supportedLanguages": "英語, 日本語, 中国語（簡体字）, 中国語（繁体字）",
-      "japaneseSupported": true,
-      "description": "だんじりに乗り、コーナーを攻めろ。日本の祭り魂を体感する疾走系アクション",
+      "supportedLanguages": "英語",
+      "japaneseSupported": false,
+      "description": "London, the 1700s. The Society of Quellath has sent for you, to play an old game of tiles that calls a demon. Lay your line, out-chant theirs, turn the tarot between nights and bend the rite with forbidden grimoires.",
       "aiSummary": null,
       "categories": [
         "新作"
@@ -392,24 +435,67 @@
       "ranks": {
         "coming_soon": 3
       },
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "detailsFetchedAt": "2026-12-25T00:24:38.643Z",
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "detailsFetchedAt": "2026-12-26T00:18:13.662Z",
       "reviewsFetchedAt": null,
       "reviewStatus": "unavailable"
     },
     {
-      "id": "steam-4530370",
-      "appId": 4530370,
+      "id": "steam-4150720",
+      "appId": 4150720,
       "kind": "game",
-      "title": "Football Manager 27",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/32b41d18ffaac3d2e1dc1a9c3915538db0ba3fca/header.jpg?t=1796173149",
-      "steamUrl": "https://store.steampowered.com/app/4530370/",
-      "releaseDate": "2026年11月10日",
+      "title": "PUKEY GODDESS SHOT TRICK",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/fb0f0f178d83fba603c7ace2964ab74f88a41ee2/header_japanese.jpg?t=1797536596",
+      "steamUrl": "https://store.steampowered.com/app/4150720/",
+      "releaseDate": "2026年12月8日",
+      "comingSoon": false,
+      "originalPrice": 666,
+      "currentPrice": 666,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "saleEndsAt": null,
+      "offerType": null,
+      "reviewLabel": null,
+      "reviewCount": null,
+      "positivePercent": null,
+      "reviewScope": "全言語・全購入種別",
+      "genres": [
+        "アドベンチャー",
+        "カジュアル",
+        "インディー"
+      ],
+      "tags": [],
+      "supportedLanguages": "英語, 中国語（簡体字）, 日本語 * , フランス語, イタリア語, ドイツ語, スペイン語 - スペイン, スペイン語－ラテンアメリカ, タイ語, トルコ語, ポルトガル語－ブラジル, ポーランド語, ロシア語, 中国語（繁体字）, 韓国語 * フル音声対応言語",
+      "japaneseSupported": true,
+      "description": "あなたを殺したいほど愛している悪魔と繰り広げる、魂を吐くか吐かせるかのロシアンルーレット飲みサバイバル。酔うほどにルールを逸脱し、死ぬほど愉しいワンナイトを味わうのだ。",
+      "aiSummary": null,
+      "categories": [
+        "話題"
+      ],
+      "groups": [
+        "top_sellers"
+      ],
+      "ranks": {
+        "top_sellers": 4
+      },
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "detailsFetchedAt": "2026-12-26T00:18:13.662Z",
+      "reviewsFetchedAt": null,
+      "reviewStatus": "unavailable"
+    },
+    {
+      "id": "steam-3357650",
+      "appId": 3357650,
+      "kind": "game",
+      "title": "PRAGMATA",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1797909207",
+      "steamUrl": "https://store.steampowered.com/app/3357650/",
+      "releaseDate": "2026年4月16日",
       "comingSoon": false,
       "originalPrice": 7990,
-      "currentPrice": 6392,
+      "currentPrice": 5273,
       "currency": "JPY",
-      "discountPercent": 20,
+      "discountPercent": 34,
       "saleEndsAt": "2027-01-04T18:00:00.000Z",
       "offerType": "discount",
       "reviewLabel": null,
@@ -417,14 +503,13 @@
       "positivePercent": null,
       "reviewScope": "全言語・全購入種別",
       "genres": [
-        "シミュレーション",
-        "スポーツ",
-        "ストラテジー"
+        "アクション",
+        "アドベンチャー"
       ],
       "tags": [],
-      "supportedLanguages": "英語, フランス語, イタリア語, ドイツ語, スペイン語 - スペイン, アラビア語, デンマーク語, オランダ語, ギリシャ語, インドネシア語, 日本語, 韓国語, ノルウェー語, ポーランド語, ポルトガル語－ポルトガル, ロシア語, 中国語（簡体字）, スペイン語－ラテンアメリカ, スウェーデン語, トルコ語",
+      "supportedLanguages": "英語 * , フランス語 * , イタリア語 * , ドイツ語 * , スペイン語 - スペイン * , アラビア語, スペイン語－ラテンアメリカ * , ポルトガル語－ブラジル * , ポーランド語, ロシア語 * , 中国語（簡体字） * , 中国語（繁体字）, 日本語 * , 韓国語 * * フル音声対応言語",
       "japaneseSupported": true,
-      "description": "クラブを選び、スカッドを鍛え上げ、世界最高峰のクラブを率いる監督として戦術を授けましょう。『FM27』は、自身のフットボール哲学が現実のものとなる舞台です。戦略性とRPG要素が融合したサッカーの世界を体感できる究極のスポーツシミュレーションゲームをお楽しみください。",
+      "description": "『プラグマタ』はカプコンが贈る完全新作タイトル。 パズルとアクションが融合した、新感覚のSFアクションアドベンチャーです。月で遭難した調査員\"ヒュー\"と、アンドロイドの少女\"ディアナ\"。AIに支配された近未来の月面世界を舞台に、二人は互いの力を頼りに地球への帰還を目指します。",
       "aiSummary": null,
       "categories": [
         "セール"
@@ -435,23 +520,66 @@
       "ranks": {
         "specials": 4
       },
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "detailsFetchedAt": "2026-12-25T00:24:38.643Z",
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "detailsFetchedAt": "2026-12-26T00:18:13.662Z",
       "reviewsFetchedAt": null,
       "reviewStatus": "unavailable"
     },
     {
-      "id": "steam-5686850",
-      "appId": 5686850,
+      "id": "steam-5429600",
+      "appId": 5429600,
       "kind": "game",
-      "title": "Mugen",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5686850/ccc84445f0ba0a7698c0bc0b9f908246ce90577e/header.jpg?t=1798149968",
-      "steamUrl": "https://store.steampowered.com/app/5686850/",
-      "releaseDate": "2026年12月24日",
+      "title": "Sea Adventure",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5429600/8973c079935cbbabbb8d0ad32a06ec9cc907dec6/header.jpg?t=1798236225",
+      "steamUrl": "https://store.steampowered.com/app/5429600/",
+      "releaseDate": "2026年12月25日",
       "comingSoon": false,
-      "originalPrice": 1500,
-      "currentPrice": 1500,
+      "originalPrice": 2100,
+      "currentPrice": 2100,
       "currency": "JPY",
+      "discountPercent": 0,
+      "saleEndsAt": null,
+      "offerType": null,
+      "reviewLabel": null,
+      "reviewCount": null,
+      "positivePercent": null,
+      "reviewScope": "全言語・全購入種別",
+      "genres": [
+        "アドベンチャー",
+        "カジュアル",
+        "インディー"
+      ],
+      "tags": [],
+      "supportedLanguages": "英語, フランス語, ドイツ語, 日本語, 韓国語, ポルトガル語－ブラジル, ロシア語, 中国語（簡体字）, スペイン語－ラテンアメリカ, 中国語（繁体字）",
+      "japaneseSupported": true,
+      "description": "マイアミで船のフジツボを削る毎日。ところが、幸運な賭けで手に入れたのはスーパーヨット。手放さずに済むかは、この三十日間にかかっている。五人の美しい女性クルーは、あなたにこの船はふさわしくないと思っている。船を勝ち取れ。クルーを勝ち取れ。",
+      "aiSummary": null,
+      "categories": [
+        "新作"
+      ],
+      "groups": [
+        "new_releases"
+      ],
+      "ranks": {
+        "new_releases": 4
+      },
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "detailsFetchedAt": "2026-12-26T00:18:13.662Z",
+      "reviewsFetchedAt": null,
+      "reviewStatus": "unavailable"
+    },
+    {
+      "id": "steam-5783200",
+      "appId": 5783200,
+      "kind": "game",
+      "title": "Boom and Bust: A Minister's Dilemma",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5783200/33737022337ec9e07fcb9f1d3a3968c23162cee1/header.jpg?t=1798062460",
+      "steamUrl": "https://store.steampowered.com/app/5783200/",
+      "releaseDate": "2026年12月26日",
+      "comingSoon": true,
+      "originalPrice": null,
+      "currentPrice": null,
+      "currency": null,
       "discountPercent": 0,
       "saleEndsAt": null,
       "offerType": null,
@@ -465,51 +593,9 @@
         "ストラテジー"
       ],
       "tags": [],
-      "supportedLanguages": "英語, 日本語",
+      "supportedLanguages": "英語, フランス語, ドイツ語, チェコ語, ポーランド語, ポルトガル語－ブラジル, ロシア語, スペイン語－ラテンアメリカ, トルコ語, 中国語（簡体字）, 日本語, 韓国語, オランダ語",
       "japaneseSupported": true,
-      "description": "墜落した宇宙船のそばに基地を築き、鉱石・石炭・氷を集めてロボットに仕事を任せる、2D のコロニー建設＆探索ゲームです。電力・酸素・水・食料を切らさないよう整え、研究を進め、宇宙船の部品とロケット燃料をそろえて次の星へ旅立ちましょう。星ごとに環境も資源も違い、大気の薄い星ではボンベの管理が命綱になります。一度行った星へはいつでも戻れます。歩いた分だけ踏破率が上がり、地図を広げるほど報酬と実績が手に入ります。",
-      "aiSummary": null,
-      "categories": [
-        "新作"
-      ],
-      "groups": [
-        "new_releases"
-      ],
-      "ranks": {
-        "new_releases": 4
-      },
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "detailsFetchedAt": "2026-12-25T00:24:38.643Z",
-      "reviewsFetchedAt": null,
-      "reviewStatus": "unavailable"
-    },
-    {
-      "id": "steam-4732750",
-      "appId": 4732750,
-      "kind": "game",
-      "title": "Rose Guns Days -Season 3-",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4732750/8f3a4b6f17bde46b9054cff2a211e58f85a5d31a/header.jpg?t=1797817948",
-      "steamUrl": "https://store.steampowered.com/app/4732750/",
-      "releaseDate": "2026年12月24日",
-      "comingSoon": true,
-      "originalPrice": null,
-      "currentPrice": null,
-      "currency": null,
-      "discountPercent": 0,
-      "saleEndsAt": null,
-      "offerType": null,
-      "reviewLabel": null,
-      "reviewCount": null,
-      "positivePercent": null,
-      "reviewScope": "全言語・全購入種別",
-      "genres": [
-        "アドベンチャー",
-        "インディー"
-      ],
-      "tags": [],
-      "supportedLanguages": "英語, 日本語, 中国語（簡体字）, 中国語（繁体字）",
-      "japaneseSupported": true,
-      "description": "1944年、未曾有の大災害に見舞われた日本は、第二次世界大戦の対戦国・米中連合軍からの無条件休戦を受諾。それにより亡国の民となった日本人であったが、それでも身を寄せ合い、狡猾に、たくましく生き抜いていた…。",
+      "description": "Experience the deepest economic simulation ever made. Lead Korzarkia through economic crisis from the minister's desk. Set budgets, taxes and monetary policy, confront banking failures and political pressure, and face the consequences of yo",
       "aiSummary": null,
       "categories": [
         "新作"
@@ -520,222 +606,8 @@
       "ranks": {
         "coming_soon": 4
       },
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "detailsFetchedAt": "2026-12-25T00:24:38.643Z",
-      "reviewsFetchedAt": null,
-      "reviewStatus": "unavailable"
-    },
-    {
-      "id": "steam-3932890",
-      "appId": 3932890,
-      "kind": "game",
-      "title": "Escape from Tarkov",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/4e3ee96a0776b20386d03290a7ad524d34d32d0e/header.jpg?t=1797599382",
-      "steamUrl": "https://store.steampowered.com/app/3932890/",
-      "releaseDate": "2025年11月15日",
-      "comingSoon": false,
-      "originalPrice": 7500,
-      "currentPrice": 5625,
-      "currency": "JPY",
-      "discountPercent": 25,
-      "saleEndsAt": null,
-      "offerType": "discount",
-      "reviewLabel": null,
-      "reviewCount": null,
-      "positivePercent": null,
-      "reviewScope": "全言語・全購入種別",
-      "genres": [
-        "アクション",
-        "MM（Massively Multiplayer）",
-        "RPG",
-        "シミュレーション"
-      ],
-      "tags": [],
-      "supportedLanguages": "英語, フランス語, イタリア語, ドイツ語, スペイン語 - スペイン, チェコ語, ハンガリー語, 日本語, 韓国語, ポーランド語, ポルトガル語－ブラジル, ルーマニア語, ロシア語, 中国語（簡体字）, スペイン語－ラテンアメリカ, タイ語, トルコ語, ベトナム語, スロバキア語, インドネシア語",
-      "japaneseSupported": true,
-      "description": "『Escape from Tarkov』は、レイド毎にリスクを伴う、ハードコアな一人称のエクストラクションシューティングゲームです。プレイヤーやAIと戦い、アイテムを収集し、生還するのです。リアルな戦闘、武器のカスタマイズ、サバイバル、取引、そしてクラフトによってこの過酷なオンライン体験を作り上げています。",
-      "aiSummary": null,
-      "categories": [
-        "話題",
-        "セール"
-      ],
-      "groups": [
-        "top_sellers"
-      ],
-      "ranks": {
-        "top_sellers": 5
-      },
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "detailsFetchedAt": "2026-12-25T00:24:38.643Z",
-      "reviewsFetchedAt": null,
-      "reviewStatus": "unavailable"
-    },
-    {
-      "id": "steam-3259780",
-      "appId": 3259780,
-      "kind": "game",
-      "title": "ファイナルファンタジー レゾナンス",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3259780/08c9be490fd97261e31c0b5ebdcfee03173cfc38/header_japanese.jpg?t=1796385715",
-      "steamUrl": "https://store.steampowered.com/app/3259780/",
-      "releaseDate": "2026年10月22日",
-      "comingSoon": false,
-      "originalPrice": 7678,
-      "currentPrice": 6910,
-      "currency": "JPY",
-      "discountPercent": 10,
-      "saleEndsAt": "2027-01-04T18:00:00.000Z",
-      "offerType": "discount",
-      "reviewLabel": null,
-      "reviewCount": null,
-      "positivePercent": null,
-      "reviewScope": "全言語・全購入種別",
-      "genres": [
-        "RPG"
-      ],
-      "tags": [],
-      "supportedLanguages": "英語 * , フランス語, ドイツ語, スペイン語 - スペイン, 中国語（簡体字）, 中国語（繁体字）, 日本語 * , 韓国語 * フル音声対応言語",
-      "japaneseSupported": true,
-      "description": "もし、「ファイナルファンタジー」がドットのまま進化を遂げていたら——。 をコンセプトに新たなドット表現で描かれる、「ファイナルファンタジー」シリーズ最新作。 《クリスタル》を巡る物語、ターン制コマンドバトルやアビリティの付け替えなどシリーズおなじみの要素に加え、豊富なやりこみ要素も数多く収録されている。",
-      "aiSummary": null,
-      "categories": [
-        "セール"
-      ],
-      "groups": [
-        "specials"
-      ],
-      "ranks": {
-        "specials": 5
-      },
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "detailsFetchedAt": "2026-12-25T00:24:38.643Z",
-      "reviewsFetchedAt": null,
-      "reviewStatus": "unavailable"
-    },
-    {
-      "id": "steam-5707090",
-      "appId": 5707090,
-      "kind": "game",
-      "title": "Techmak Classic Games",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707090/88558bce23a0b4d24574365cd7b9386bc8a57c83/header.jpg?t=1798147168",
-      "steamUrl": "https://store.steampowered.com/app/5707090/",
-      "releaseDate": "2026年12月24日",
-      "comingSoon": false,
-      "originalPrice": 420,
-      "currentPrice": 336,
-      "currency": "JPY",
-      "discountPercent": 20,
-      "saleEndsAt": null,
-      "offerType": "discount",
-      "reviewLabel": null,
-      "reviewCount": null,
-      "positivePercent": null,
-      "reviewScope": "全言語・全購入種別",
-      "genres": [
-        "カジュアル",
-        "インディー",
-        "ストラテジー"
-      ],
-      "tags": [],
-      "supportedLanguages": "英語, フランス語, イタリア語, ドイツ語, スペイン語 - スペイン, アラビア語, ロシア語, トルコ語",
-      "japaneseSupported": false,
-      "description": "Classic Okey and 101 Okey in one game. Backgammon, Chess, 3D Billiards, FreeCell, Solitaire, Batak, Ludo and Checkers are available as DLC. Play against bots or host online tables with your Steam friends. No ads, no subscriptions.",
-      "aiSummary": null,
-      "categories": [
-        "新作",
-        "セール"
-      ],
-      "groups": [
-        "new_releases"
-      ],
-      "ranks": {
-        "new_releases": 5
-      },
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "detailsFetchedAt": "2026-12-25T00:24:38.643Z",
-      "reviewsFetchedAt": null,
-      "reviewStatus": "unavailable"
-    },
-    {
-      "id": "steam-4644550",
-      "appId": 4644550,
-      "kind": "game",
-      "title": "Treug Dispute: Tabletop Interpretation",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4644550/f87cabc47fad83f834ab329fe7646c32bf4518da/header.jpg?t=1797784721",
-      "steamUrl": "https://store.steampowered.com/app/4644550/",
-      "releaseDate": "2026年12月24日",
-      "comingSoon": true,
-      "originalPrice": null,
-      "currentPrice": null,
-      "currency": null,
-      "discountPercent": 0,
-      "saleEndsAt": null,
-      "offerType": null,
-      "reviewLabel": null,
-      "reviewCount": null,
-      "positivePercent": null,
-      "reviewScope": "全言語・全購入種別",
-      "genres": [
-        "インディー",
-        "ストラテジー"
-      ],
-      "tags": [],
-      "supportedLanguages": "英語, フランス語, イタリア語, ドイツ語, スペイン語 - スペイン, アラビア語, ブルガリア語, チェコ語, デンマーク語, オランダ語, フィンランド語, ギリシャ語, ハンガリー語, インドネシア語, 日本語, 韓国語, ノルウェー語, ポーランド語, ポルトガル語－ブラジル, ポルトガル語－ポルトガル, ルーマニア語, ロシア語, 中国語（簡体字）, スペイン語－ラテンアメリカ, スウェーデン語, タイ語, 中国語（繁体字）, トルコ語, ウクライナ語, ベトナム語, アフリカーンス語, アルバニア語, アムハラ語, アルメニア語, アッサム語, アゼルバイジャン語, ベンガル語, バスク語, ベラルーシ語, ボスニア語, カタルーニャ語, チェロキー語, クロアチア語, ダリー語, エストニア語, フィリピン語, ガリシア語, ジョージア語, グジャラート語, ハウサ語, ヘブライ語, ヒンディー語, アイスランド語, イボ語, アイルランド語, キチェ語, カンナダ語, カザフ語, クメール語, ルワンダ語, コンカニ語, キルギス語, ラトビア語, リトアニア語, ルクセンブルク語, マケドニア語, マレー語, マラヤーラム語, マルタ語, マオリ語, マラーティー語, モンゴル語, ネパール語, オリヤー語, ペルシア語, パンジャブ語（グルムキー語）, パンジャブ語（シャームキー語）, ケチュア語, スコットランド語, セルビア語, シンド語, シンハラ語, スロバキア語, スロベニア語, ソラニー語, ソト語, スワヒリ語, タジク語, タミル語, タタール語, テルグ語, ティグリニャ語, ツワナ語, トルクメン語, ウルドゥー語, ウイグル語, ウズベク語, バレンシア語, ウェールズ語, ウォロフ語, コサ語, ヨルバ語, ズールー語",
-      "japaneseSupported": true,
-      "description": "In this single-player board game, you take control of the city of Treug and overcome the Crises that befell it. Balance resources and develop the city. But most importantly: find out how this story truly ended.",
-      "aiSummary": null,
-      "categories": [
-        "新作"
-      ],
-      "groups": [
-        "coming_soon"
-      ],
-      "ranks": {
-        "coming_soon": 5
-      },
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "detailsFetchedAt": "2026-12-25T00:24:38.643Z",
-      "reviewsFetchedAt": null,
-      "reviewStatus": "unavailable"
-    },
-    {
-      "id": "steam-4435490",
-      "appId": 4435490,
-      "kind": "game",
-      "title": "Call of Duty®: Modern Warfare® 4",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/47d9fe2f127eda61898acdefbfa8907503ac3c7a/header_japanese.jpg?t=1797360964",
-      "steamUrl": "https://store.steampowered.com/app/4435490/",
-      "releaseDate": "2026年10月22日",
-      "comingSoon": false,
-      "originalPrice": 9800,
-      "currentPrice": 6860,
-      "currency": "JPY",
-      "discountPercent": 30,
-      "saleEndsAt": null,
-      "offerType": "discount",
-      "reviewLabel": null,
-      "reviewCount": null,
-      "positivePercent": null,
-      "reviewScope": "全言語・全購入種別",
-      "genres": [
-        "アクション"
-      ],
-      "tags": [],
-      "supportedLanguages": "英語 * , フランス語 * , イタリア語 * , ドイツ語 * , スペイン語 - スペイン * , 韓国語 * , ポーランド語, ロシア語, 中国語（繁体字）, 日本語 * , スペイン語－ラテンアメリカ * , アラビア語, 中国語（簡体字） * , ポルトガル語－ブラジル * * フル音声対応言語",
-      "japaneseSupported": true,
-      "description": "「Call of Duty®: Modern Warfare® 4」では、朝鮮半島で戦争が勃発。北朝鮮が大規模侵攻に踏み切り、世界情勢を揺るがす脅威が広がっていく。",
-      "aiSummary": null,
-      "categories": [
-        "話題",
-        "セール"
-      ],
-      "groups": [
-        "top_sellers"
-      ],
-      "ranks": {
-        "top_sellers": 6
-      },
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "detailsFetchedAt": "2026-12-25T00:24:38.643Z",
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "detailsFetchedAt": "2026-12-26T00:18:13.662Z",
       "reviewsFetchedAt": null,
       "reviewStatus": "unavailable"
     },
@@ -778,24 +650,24 @@
       "ranks": {
         "specials": 7
       },
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "detailsFetchedAt": "2026-12-25T00:24:38.643Z",
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "detailsFetchedAt": "2026-12-26T00:18:13.662Z",
       "reviewsFetchedAt": null,
       "reviewStatus": "unavailable"
     },
     {
-      "id": "steam-5416430",
-      "appId": 5416430,
+      "id": "steam-4939110",
+      "appId": 4939110,
       "kind": "game",
-      "title": "The Hero's Legacy",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5416430/a42f26f4a46dc0f2466dd63bc16b473705793655/header_alt_assets_0_japanese.jpg?t=1798146072",
-      "steamUrl": "https://store.steampowered.com/app/5416430/",
-      "releaseDate": "2026年12月24日",
+      "title": "Chaos Cinema",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4939110/0c2d9588dd9a616a9b50fb77110a79536fc7f75a/header.jpg?t=1798235503",
+      "steamUrl": "https://store.steampowered.com/app/4939110/",
+      "releaseDate": "2026年12月25日",
       "comingSoon": false,
-      "originalPrice": 2050,
-      "currentPrice": 1230,
+      "originalPrice": 1900,
+      "currentPrice": 1710,
       "currency": "JPY",
-      "discountPercent": 40,
+      "discountPercent": 10,
       "saleEndsAt": null,
       "offerType": "discount",
       "reviewLabel": null,
@@ -803,14 +675,12 @@
       "positivePercent": null,
       "reviewScope": "全言語・全購入種別",
       "genres": [
-        "アクション",
-        "インディー",
-        "RPG"
+        "シミュレーション"
       ],
       "tags": [],
-      "supportedLanguages": "英語, フランス語, イタリア語, ドイツ語, スペイン語 - スペイン, 日本語, 韓国語, ポーランド語, ポルトガル語－ブラジル, ロシア語, 中国語（簡体字）, 中国語（繁体字）",
+      "supportedLanguages": "英語 * , フランス語, イタリア語, ドイツ語, 日本語, ロシア語 * フル音声対応言語",
       "japaneseSupported": true,
-      "description": "『Realm of the Mad God』の弾幕協力プレイと、『Path of Exile』『Diablo』の戦利品とビルド構築を融合したピクセルアートのARPG。ソロ、オンライン、LAN、最大4人の画面分割ローカル協力プレイに対応。ソフトコアでもハードコアでも遊べる。",
+      "description": "自分の映画館で最初に上映するなら、どんな映画を選びますか？ 古い映写機を動かし、ポップコーンを作って、最初のお客様を迎えましょう。オフィスを購入すれば、館内を上からリアルタイムで見渡しながらスタッフに指示を出せます。忙しいときは自分で売店を手伝うこともできます。",
       "aiSummary": null,
       "categories": [
         "新作",
@@ -820,21 +690,21 @@
         "new_releases"
       ],
       "ranks": {
-        "new_releases": 6
+        "new_releases": 5
       },
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "detailsFetchedAt": "2026-12-25T00:24:38.643Z",
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "detailsFetchedAt": "2026-12-26T00:18:13.662Z",
       "reviewsFetchedAt": null,
       "reviewStatus": "unavailable"
     },
     {
-      "id": "steam-3564380",
-      "appId": 3564380,
+      "id": "steam-5066730",
+      "appId": 5066730,
       "kind": "game",
-      "title": "ミームの残響-欠片の海を漂うあなたへ",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564380/631cda8305d2ce189759b9583e087244cd154be1/header.jpg?t=1795921196",
-      "steamUrl": "https://store.steampowered.com/app/3564380/",
-      "releaseDate": "2026年12月24日",
+      "title": "Look Again",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5066730/4e066230f2606f32684262b58de35689cd86497c/header.jpg?t=1797894699",
+      "steamUrl": "https://store.steampowered.com/app/5066730/",
+      "releaseDate": "2026年12月27日",
       "comingSoon": true,
       "originalPrice": null,
       "currentPrice": null,
@@ -847,14 +717,12 @@
       "positivePercent": null,
       "reviewScope": "全言語・全購入種別",
       "genres": [
-        "アドベンチャー",
-        "インディー",
-        "RPG"
+        "インディー"
       ],
       "tags": [],
-      "supportedLanguages": "中国語（簡体字）, 英語, 日本語, 中国語（繁体字）, 韓国語",
+      "supportedLanguages": "英語, ロシア語 * , フランス語, イタリア語, ドイツ語, スペイン語 - スペイン, 中国語（簡体字）, 韓国語, ポーランド語, ポルトガル語－ブラジル, トルコ語, 日本語, カザフ語 * フル音声対応言語",
       "japaneseSupported": true,
-      "description": "ミームの空間へようこそ！無数の欠片が織りなすデジタルの夢。風車の平原を越え、深海電子都市へ降り、猫の石像で過去と未来をつなぎ、古びた列車で銀の河へ。電波系・漫遊テキストADVを体験しよう！",
+      "description": "VHS風の雰囲気漂う、家庭内ホラーゲーム。類似のVHSゲームシリーズからインスピレーションを得た作品。 ジャンルは「お使い」「召使い」「散歩」「ウォーキングシミュレーター」。 平凡な一週間が、いかにして悪夢へと変貌していくのかを描く物語。",
       "aiSummary": null,
       "categories": [
         "新作"
@@ -863,10 +731,181 @@
         "coming_soon"
       ],
       "ranks": {
-        "coming_soon": 6
+        "coming_soon": 5
       },
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "detailsFetchedAt": "2026-12-25T00:24:38.643Z",
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "detailsFetchedAt": "2026-12-26T00:18:13.662Z",
+      "reviewsFetchedAt": null,
+      "reviewStatus": "unavailable"
+    },
+    {
+      "id": "steam-3259780",
+      "appId": 3259780,
+      "kind": "game",
+      "title": "ファイナルファンタジー レゾナンス",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3259780/08c9be490fd97261e31c0b5ebdcfee03173cfc38/header_japanese.jpg?t=1796385715",
+      "steamUrl": "https://store.steampowered.com/app/3259780/",
+      "releaseDate": "2026年10月22日",
+      "comingSoon": false,
+      "originalPrice": 7678,
+      "currentPrice": 6910,
+      "currency": "JPY",
+      "discountPercent": 10,
+      "saleEndsAt": "2027-01-04T18:00:00.000Z",
+      "offerType": "discount",
+      "reviewLabel": null,
+      "reviewCount": null,
+      "positivePercent": null,
+      "reviewScope": "全言語・全購入種別",
+      "genres": [
+        "RPG"
+      ],
+      "tags": [],
+      "supportedLanguages": "英語 * , フランス語, ドイツ語, スペイン語 - スペイン, 中国語（簡体字）, 中国語（繁体字）, 日本語 * , 韓国語 * フル音声対応言語",
+      "japaneseSupported": true,
+      "description": "もし、「ファイナルファンタジー」がドットのまま進化を遂げていたら——。 をコンセプトに新たなドット表現で描かれる、「ファイナルファンタジー」シリーズ最新作。 《クリスタル》を巡る物語、ターン制コマンドバトルやアビリティの付け替えなどシリーズおなじみの要素に加え、豊富なやりこみ要素も数多く収録されている。",
+      "aiSummary": null,
+      "categories": [
+        "話題",
+        "セール"
+      ],
+      "groups": [
+        "top_sellers",
+        "specials"
+      ],
+      "ranks": {
+        "top_sellers": 6,
+        "specials": 6
+      },
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "detailsFetchedAt": "2026-12-26T00:18:13.662Z",
+      "reviewsFetchedAt": null,
+      "reviewStatus": "unavailable"
+    },
+    {
+      "id": "steam-4427770",
+      "appId": 4427770,
+      "kind": "game",
+      "title": "The Falling Skies",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4427770/02f6397b2ff34fa73c8e8127de851fc54f897b6a/header_alt_assets_0.jpg?t=1798233173",
+      "steamUrl": "https://store.steampowered.com/app/4427770/",
+      "releaseDate": "2026年12月25日",
+      "comingSoon": false,
+      "originalPrice": 705,
+      "currentPrice": 705,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "saleEndsAt": null,
+      "offerType": null,
+      "reviewLabel": null,
+      "reviewCount": null,
+      "positivePercent": null,
+      "reviewScope": "全言語・全購入種別",
+      "genres": [
+        "アドベンチャー"
+      ],
+      "tags": [],
+      "supportedLanguages": "英語 * , フランス語, イタリア語, ドイツ語, スペイン語 - スペイン, ロシア語, ウクライナ語, 中国語（簡体字）, 韓国語, ポーランド語, ポルトガル語－ブラジル, トルコ語, 日本語 * フル音声対応言語",
+      "japaneseSupported": true,
+      "description": "Explore a cursed forest where the past refuses to die. As a new forest ranger, uncover the truth behind a forgotten tragedy, navigate shifting paths, and face mysterious distortions that blur the line between reality and nightmare.",
+      "aiSummary": null,
+      "categories": [
+        "新作"
+      ],
+      "groups": [
+        "new_releases"
+      ],
+      "ranks": {
+        "new_releases": 6
+      },
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "detailsFetchedAt": "2026-12-26T00:18:13.662Z",
+      "reviewsFetchedAt": null,
+      "reviewStatus": "unavailable"
+    },
+    {
+      "id": "steam-5129020",
+      "appId": 5129020,
+      "kind": "game",
+      "title": "Operation Night Shift 2",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5129020/1531a2a15f341d4939898484319ed103c361dc07/header.jpg?t=1798231484",
+      "steamUrl": "https://store.steampowered.com/app/5129020/",
+      "releaseDate": "2026年12月25日",
+      "comingSoon": false,
+      "originalPrice": 395,
+      "currentPrice": 395,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "saleEndsAt": null,
+      "offerType": null,
+      "reviewLabel": null,
+      "reviewCount": null,
+      "positivePercent": null,
+      "reviewScope": "全言語・全購入種別",
+      "genres": [
+        "アクション",
+        "インディー"
+      ],
+      "tags": [],
+      "supportedLanguages": "英語 * * フル音声対応言語",
+      "japaneseSupported": false,
+      "description": "Hired by Robot Industries 12, you're promised a life-changing $1,000,000 payout for a high-risk mission. All you have to do is follow orders and survive the locations. What could possibly go wrong?",
+      "aiSummary": null,
+      "categories": [
+        "新作"
+      ],
+      "groups": [
+        "new_releases"
+      ],
+      "ranks": {
+        "new_releases": 7
+      },
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "detailsFetchedAt": "2026-12-26T00:18:13.662Z",
+      "reviewsFetchedAt": null,
+      "reviewStatus": "unavailable"
+    },
+    {
+      "id": "steam-5707380",
+      "appId": 5707380,
+      "kind": "game",
+      "title": "Australian Rules Football Manager 2027",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5707380/320f4cb16284087b71068d9f8c49c85c54453760/header.jpg?t=1797264495",
+      "steamUrl": "https://store.steampowered.com/app/5707380/",
+      "releaseDate": "2026年12月27日",
+      "comingSoon": true,
+      "originalPrice": null,
+      "currentPrice": null,
+      "currency": null,
+      "discountPercent": 0,
+      "saleEndsAt": null,
+      "offerType": null,
+      "reviewLabel": null,
+      "reviewCount": null,
+      "positivePercent": null,
+      "reviewScope": "全言語・全購入種別",
+      "genres": [
+        "シミュレーション",
+        "スポーツ",
+        "ストラテジー",
+        "早期アクセス"
+      ],
+      "tags": [],
+      "supportedLanguages": "英語 * * フル音声対応言語",
+      "japaneseSupported": false,
+      "description": "Take charge of an Australian rules football club in a sports management simulation. Recruit and develop players, negotiate contracts, manage club finances and shape your tactics. Coach matches in 3D as you build a squad capable of winning t",
+      "aiSummary": null,
+      "categories": [
+        "新作"
+      ],
+      "groups": [
+        "coming_soon"
+      ],
+      "ranks": {
+        "coming_soon": 7
+      },
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "detailsFetchedAt": "2026-12-26T00:18:13.662Z",
       "reviewsFetchedAt": null,
       "reviewStatus": "unavailable"
     },
@@ -906,26 +945,112 @@
         "top_sellers"
       ],
       "ranks": {
-        "top_sellers": 7
+        "top_sellers": 8
       },
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "detailsFetchedAt": "2026-12-25T00:24:38.643Z",
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "detailsFetchedAt": "2026-12-26T00:18:13.662Z",
       "reviewsFetchedAt": null,
       "reviewStatus": "unavailable"
     },
     {
-      "id": "steam-5765180",
-      "appId": 5765180,
+      "id": "steam-814380",
+      "appId": 814380,
       "kind": "game",
-      "title": "The Ancients",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5765180/dcb2f9ff0519e58a6005c87a4dea0f640555dab8/header.jpg?t=1798143334",
-      "steamUrl": "https://store.steampowered.com/app/5765180/",
-      "releaseDate": "2026年12月24日",
+      "title": "Sekiro™: Shadows Die Twice - GOTY Edition",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
+      "steamUrl": "https://store.steampowered.com/app/814380/",
+      "releaseDate": "2019年3月21日",
       "comingSoon": false,
-      "originalPrice": 705,
-      "currentPrice": 599,
+      "originalPrice": 8360,
+      "currentPrice": 4180,
       "currency": "JPY",
-      "discountPercent": 15,
+      "discountPercent": 50,
+      "saleEndsAt": "2027-01-04T18:00:00.000Z",
+      "offerType": "discount",
+      "reviewLabel": null,
+      "reviewCount": null,
+      "positivePercent": null,
+      "reviewScope": "全言語・全購入種別",
+      "genres": [
+        "アクション",
+        "アドベンチャー"
+      ],
+      "tags": [],
+      "supportedLanguages": "英語 * , フランス語 * , イタリア語 * , ドイツ語 * , スペイン語 - スペイン * , 日本語 * , 韓国語, ポーランド語, ロシア語, 中国語（簡体字）, タイ語, 中国語（繁体字）, ポルトガル語－ブラジル * フル音声対応言語",
+      "japaneseSupported": true,
+      "description": "隻腕の狼、戦国に忍ぶ。 史上最も血なまぐさい時代・戦国を舞台に、孤独な忍びの戦いを描くアクション・アドベンチャー。",
+      "aiSummary": null,
+      "categories": [
+        "セール"
+      ],
+      "groups": [
+        "specials"
+      ],
+      "ranks": {
+        "specials": 8
+      },
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "detailsFetchedAt": "2026-12-26T00:18:13.662Z",
+      "reviewsFetchedAt": null,
+      "reviewStatus": "unavailable"
+    },
+    {
+      "id": "steam-5601650",
+      "appId": 5601650,
+      "kind": "game",
+      "title": "Saint Hallow",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5601650/10207944363710e77c511904ce613e421b310eff/header.jpg?t=1798230896",
+      "steamUrl": "https://store.steampowered.com/app/5601650/",
+      "releaseDate": "2026年12月25日",
+      "comingSoon": false,
+      "originalPrice": 560,
+      "currentPrice": 560,
+      "currency": "JPY",
+      "discountPercent": 0,
+      "saleEndsAt": null,
+      "offerType": null,
+      "reviewLabel": null,
+      "reviewCount": null,
+      "positivePercent": null,
+      "reviewScope": "全言語・全購入種別",
+      "genres": [
+        "アクション",
+        "アドベンチャー",
+        "インディー",
+        "ストラテジー"
+      ],
+      "tags": [],
+      "supportedLanguages": "英語",
+      "japaneseSupported": false,
+      "description": "An nice little adventure game with a SPRINKLE of horror on top, this Cat and Mouse game is a steady paced, action oriented experience! Gather coins, find notes, and escape the claws of the Traeger Wolf. Be sure to utilize your powers, they ",
+      "aiSummary": null,
+      "categories": [
+        "新作"
+      ],
+      "groups": [
+        "new_releases"
+      ],
+      "ranks": {
+        "new_releases": 8
+      },
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "detailsFetchedAt": "2026-12-26T00:18:13.662Z",
+      "reviewsFetchedAt": null,
+      "reviewStatus": "unavailable"
+    },
+    {
+      "id": "steam-5274480",
+      "appId": 5274480,
+      "kind": "game",
+      "title": "プロやきゅう好きやねん！プロ野球チーム経営シミュレーション－ボールパーク・チャンピオンズ－",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5274480/0a82ea8f66248d277207752427e5d0cd1f9fe7ec/header_japanese.jpg?t=1798038022",
+      "steamUrl": "https://store.steampowered.com/app/5274480/",
+      "releaseDate": "2026年12月23日",
+      "comingSoon": false,
+      "originalPrice": 2400,
+      "currentPrice": 2160,
+      "currency": "JPY",
+      "discountPercent": 10,
       "saleEndsAt": null,
       "offerType": "discount",
       "reviewLabel": null,
@@ -935,12 +1060,99 @@
       "genres": [
         "インディー",
         "シミュレーション",
-        "ストラテジー"
+        "スポーツ",
+        "早期アクセス"
       ],
       "tags": [],
-      "supportedLanguages": "英語, フランス語, イタリア語, ドイツ語, スペイン語 - スペイン, アラビア語, インドネシア語, 日本語, 韓国語, ポーランド語, ポルトガル語－ブラジル, ロシア語, 中国語（簡体字）, トルコ語, ウクライナ語, ベトナム語, ベンガル語, ヒンディー語",
+      "supportedLanguages": "日本語, 英語, スペイン語－ラテンアメリカ, ポルトガル語－ブラジル, 中国語（簡体字）, 中国語（繁体字）, 韓国語",
       "japaneseSupported": true,
-      "description": "The year is 1220. Eastern Europe, on the edge of Asia. You start with a village of 200 people — and not one of them is expendable. In this historical strategy game every warrior was a craftsman yesterday, and one lost battle or winter march",
+      "description": "弱小球団から、時代を築く名門へ。ドラフト、選手育成、FA、トレード、球場経営を通じて、あなただけのプロ野球史を作る本格球団経営シミュレーション。二刀流への挑戦、無名選手の覚醒、予想外の移籍――毎年、新たなドラマが生まれる。",
+      "aiSummary": null,
+      "categories": [
+        "話題",
+        "セール"
+      ],
+      "groups": [
+        "top_sellers"
+      ],
+      "ranks": {
+        "top_sellers": 9
+      },
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "detailsFetchedAt": "2026-12-26T00:18:13.662Z",
+      "reviewsFetchedAt": null,
+      "reviewStatus": "unavailable"
+    },
+    {
+      "id": "steam-3321460",
+      "appId": 3321460,
+      "kind": "game",
+      "title": "紅の砂漠 Enhanced",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/60c0c01e230db86558e019517c5ae51a8ac09675/header_japanese.jpg?t=1798107232",
+      "steamUrl": "https://store.steampowered.com/app/3321460/",
+      "releaseDate": "2026年3月19日",
+      "comingSoon": false,
+      "originalPrice": 9680,
+      "currentPrice": 7744,
+      "currency": "JPY",
+      "discountPercent": 20,
+      "saleEndsAt": "2027-01-04T18:00:00.000Z",
+      "offerType": "discount",
+      "reviewLabel": null,
+      "reviewCount": null,
+      "positivePercent": null,
+      "reviewScope": "全言語・全購入種別",
+      "genres": [
+        "アクション",
+        "アドベンチャー"
+      ],
+      "tags": [],
+      "supportedLanguages": "英語 * , フランス語 * , イタリア語, ドイツ語 * , スペイン語 - スペイン * , 日本語 * , 韓国語 * , ポーランド語, ロシア語, 中国語（簡体字） * , スペイン語－ラテンアメリカ, 中国語（繁体字）, ポルトガル語－ブラジル * , トルコ語, アラビア語 * フル音声対応言語",
+      "japaneseSupported": true,
+      "description": "ファイウェル大陸を舞台に繰り広げられるオープンワールド・アクションアドベンチャー「紅の砂漠」。 あなたは灰色たてがみのクリフとなり、失ったすべてを取り戻し、迫り来る脅威から世界を救うための旅へと踏み出します。 広大な荒野、隠された古代遺跡、神秘なる「アビス」の領域を駆け巡り、戦い、探索し、発見しながら、 自分だけの道を切り拓いてください。",
+      "aiSummary": null,
+      "categories": [
+        "セール"
+      ],
+      "groups": [
+        "specials"
+      ],
+      "ranks": {
+        "specials": 9
+      },
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "detailsFetchedAt": "2026-12-26T00:18:13.662Z",
+      "reviewsFetchedAt": null,
+      "reviewStatus": "unavailable"
+    },
+    {
+      "id": "steam-5625470",
+      "appId": 5625470,
+      "kind": "game",
+      "title": "Train Keeper",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625470/6c7e2da5839203f9460392291b64ea13bd98ba76/header.jpg?t=1798229629",
+      "steamUrl": "https://store.steampowered.com/app/5625470/",
+      "releaseDate": "2026年12月25日",
+      "comingSoon": false,
+      "originalPrice": 790,
+      "currentPrice": 711,
+      "currency": "JPY",
+      "discountPercent": 10,
+      "saleEndsAt": null,
+      "offerType": "discount",
+      "reviewLabel": null,
+      "reviewCount": null,
+      "positivePercent": null,
+      "reviewScope": "全言語・全購入種別",
+      "genres": [
+        "カジュアル",
+        "インディー",
+        "シミュレーション"
+      ],
+      "tags": [],
+      "supportedLanguages": "英語, スペイン語 - スペイン, フランス語, ドイツ語, ポルトガル語－ブラジル, ロシア語, 日本語, 韓国語, 中国語（簡体字）",
+      "japaneseSupported": true,
+      "description": "夜行列車を舞台にした、のんびり遊べる一人称視点のお片付けシミュレーター。ベッドを整え、食卓を準備し、22両に散らばった最大2,443個の品を元の場所へ。スキルを解放して自分のペースで遊ぶことも、ハードコアモードでタイムに挑むこともできます。",
       "aiSummary": null,
       "categories": [
         "新作",
@@ -950,21 +1162,21 @@
         "new_releases"
       ],
       "ranks": {
-        "new_releases": 7
+        "new_releases": 9
       },
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "detailsFetchedAt": "2026-12-25T00:24:38.643Z",
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "detailsFetchedAt": "2026-12-26T00:18:13.662Z",
       "reviewsFetchedAt": null,
       "reviewStatus": "unavailable"
     },
     {
-      "id": "steam-5000120",
-      "appId": 5000120,
+      "id": "steam-5781860",
+      "appId": 5781860,
       "kind": "game",
-      "title": "Window Sitters",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5000120/888aea81792c1d317d06f35921677d7258ff6f1d/header.jpg?t=1797142207",
-      "steamUrl": "https://store.steampowered.com/app/5000120/",
-      "releaseDate": "2026年12月24日",
+      "title": "Shhh! Babanne's Junkyard",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5781860/7f1cc8bdc808d6a6a79427e64f3ed4f9d48f25fc/header.jpg?t=1798234270",
+      "steamUrl": "https://store.steampowered.com/app/5781860/",
+      "releaseDate": "2026年12月27日",
       "comingSoon": true,
       "originalPrice": null,
       "currentPrice": null,
@@ -977,13 +1189,13 @@
       "positivePercent": null,
       "reviewScope": "全言語・全購入種別",
       "genres": [
-        "アニメーション & モデリング",
-        "デザイン & イラストレーション"
+        "カジュアル",
+        "インディー"
       ],
       "tags": [],
-      "supportedLanguages": "英語",
-      "japaneseSupported": false,
-      "description": "Simple desktop customizer that's not distracting, low on resource use, and extremely simple to use. Upload a gif, APNG, or just a static image and make your desktop feel even more like yours!",
+      "supportedLanguages": "英語, フランス語, ドイツ語, スペイン語 - スペイン, アラビア語, インドネシア語, 日本語, 韓国語, ポルトガル語－ブラジル, ロシア語, 中国語（簡体字）, 中国語（繁体字）, トルコ語, ベトナム語, ベンガル語, ヒンディー語, マラーティー語, タミル語, テルグ語, ウルドゥー語",
+      "japaneseSupported": true,
+      "description": "仲間とおばあちゃんのゴミ山をお掃除。でも絶対に起こさないで。お宝を掘り、いとこをカタパルトで飛ばし、ガラクタでロケットを作ろう。くしゃみひとつで目を覚まし、捕まったら物干しロープ行き。1～4人協力プレイ。",
       "aiSummary": null,
       "categories": [
         "新作"
@@ -992,26 +1204,26 @@
         "coming_soon"
       ],
       "ranks": {
-        "coming_soon": 7
+        "coming_soon": 9
       },
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "detailsFetchedAt": "2026-12-25T00:24:38.643Z",
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "detailsFetchedAt": "2026-12-26T00:18:13.662Z",
       "reviewsFetchedAt": null,
       "reviewStatus": "unavailable"
     },
     {
-      "id": "steam-1623730",
-      "appId": 1623730,
+      "id": "steam-3164500",
+      "appId": 3164500,
       "kind": "game",
-      "title": "Palworld / パルワールド",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
-      "steamUrl": "https://store.steampowered.com/app/1623730/",
-      "releaseDate": "2026年7月9日",
+      "title": "Schedule I",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164500/header.jpg?t=1798107365",
+      "steamUrl": "https://store.steampowered.com/app/3164500/",
+      "releaseDate": "2025年3月24日",
       "comingSoon": false,
-      "originalPrice": 3400,
-      "currentPrice": 2380,
+      "originalPrice": 2300,
+      "currentPrice": 1380,
       "currency": "JPY",
-      "discountPercent": 30,
+      "discountPercent": 40,
       "saleEndsAt": "2027-01-04T18:00:00.000Z",
       "offerType": "discount",
       "reviewLabel": null,
@@ -1020,270 +1232,15 @@
       "reviewScope": "全言語・全購入種別",
       "genres": [
         "アクション",
-        "アドベンチャー",
         "インディー",
-        "RPG"
+        "シミュレーション",
+        "ストラテジー",
+        "早期アクセス"
       ],
       "tags": [],
-      "supportedLanguages": "英語, 中国語（簡体字）, 中国語（繁体字）, 日本語, フランス語, イタリア語, ドイツ語, スペイン語 - スペイン, ポルトガル語－ブラジル, ロシア語, 韓国語, インドネシア語, スペイン語－ラテンアメリカ, タイ語, トルコ語, ベトナム語, ポーランド語",
+      "supportedLanguages": "英語 * , フランス語, イタリア語, ドイツ語, スペイン語 - スペイン, 日本語, ポルトガル語－ブラジル, 中国語（簡体字） * フル音声対応言語",
       "japaneseSupported": true,
-      "description": "広大な世界で不思議な生物『パル』を集めて、戦闘・建築・農業を行わせたり、工場で労働させたりする全く新しいマルチ対応のオープンワールドサバイバルクラフトゲームです。",
-      "aiSummary": null,
-      "categories": [
-        "セール"
-      ],
-      "groups": [
-        "specials"
-      ],
-      "ranks": {
-        "specials": 8
-      },
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "detailsFetchedAt": "2026-12-25T00:24:38.643Z",
-      "reviewsFetchedAt": null,
-      "reviewStatus": "unavailable"
-    },
-    {
-      "id": "steam-5615030",
-      "appId": 5615030,
-      "kind": "game",
-      "title": "Spare Parts: Episode 3",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5615030/8fc5634357b6b9cc6c53ad1d66cb0f956dc3b504/header.jpg?t=1798144902",
-      "steamUrl": "https://store.steampowered.com/app/5615030/",
-      "releaseDate": "2026年12月24日",
-      "comingSoon": false,
-      "originalPrice": 2100,
-      "currentPrice": 1890,
-      "currency": "JPY",
-      "discountPercent": 10,
-      "saleEndsAt": null,
-      "offerType": "discount",
-      "reviewLabel": null,
-      "reviewCount": null,
-      "positivePercent": null,
-      "reviewScope": "全言語・全購入種別",
-      "genres": [
-        "カジュアル"
-      ],
-      "tags": [],
-      "supportedLanguages": "英語",
-      "japaneseSupported": false,
-      "description": "Unit 02 wants nothing more than to hide away in the basement, passing the days doing nothing of consequence with Unit 04. But Unit 03—now Melanie—seeks to run a cafe for humans upstairs, and it's only a matter of time before their secret is",
-      "aiSummary": null,
-      "categories": [
-        "新作",
-        "セール"
-      ],
-      "groups": [
-        "new_releases"
-      ],
-      "ranks": {
-        "new_releases": 8
-      },
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "detailsFetchedAt": "2026-12-25T00:24:38.643Z",
-      "reviewsFetchedAt": null,
-      "reviewStatus": "unavailable"
-    },
-    {
-      "id": "steam-2246340",
-      "appId": 2246340,
-      "kind": "game",
-      "title": "モンスターハンターワイルズ",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1797310963",
-      "steamUrl": "https://store.steampowered.com/app/2246340/",
-      "releaseDate": "2025年2月27日",
-      "comingSoon": false,
-      "originalPrice": 4990,
-      "currentPrice": 3742,
-      "currency": "JPY",
-      "discountPercent": 25,
-      "saleEndsAt": null,
-      "offerType": "discount",
-      "reviewLabel": null,
-      "reviewCount": null,
-      "positivePercent": null,
-      "reviewScope": "全言語・全購入種別",
-      "genres": [
-        "アクション",
-        "アドベンチャー",
-        "RPG"
-      ],
-      "tags": [],
-      "supportedLanguages": "英語 * , フランス語 * , イタリア語 * , ドイツ語 * , スペイン語 - スペイン * , アラビア語, スペイン語－ラテンアメリカ * , ポルトガル語－ブラジル * , ポーランド語, ロシア語 * , 中国語（簡体字） * , 中国語（繁体字）, 日本語 * , 韓国語, タイ語 * フル音声対応言語",
-      "japaneseSupported": true,
-      "description": "荒々しく獰猛な自然が、襲い来る。 刻一刻とダイナミックにその姿を変貌させるフィールド。二面性をもつ世界に生きる、モンスターと人々の物語。 進化したハンティングアクションと、途切れることのない没入感を追求した究極の狩猟体験が、あなたを待っている。",
-      "aiSummary": null,
-      "categories": [
-        "話題",
-        "セール"
-      ],
-      "groups": [
-        "top_sellers"
-      ],
-      "ranks": {
-        "top_sellers": 9
-      },
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "detailsFetchedAt": "2026-12-25T00:24:38.643Z",
-      "reviewsFetchedAt": null,
-      "reviewStatus": "unavailable"
-    },
-    {
-      "id": "steam-3357650",
-      "appId": 3357650,
-      "kind": "game",
-      "title": "PRAGMATA",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1797909207",
-      "steamUrl": "https://store.steampowered.com/app/3357650/",
-      "releaseDate": "2026年4月16日",
-      "comingSoon": false,
-      "originalPrice": 7990,
-      "currentPrice": 5273,
-      "currency": "JPY",
-      "discountPercent": 34,
-      "saleEndsAt": "2027-01-04T18:00:00.000Z",
-      "offerType": "discount",
-      "reviewLabel": null,
-      "reviewCount": null,
-      "positivePercent": null,
-      "reviewScope": "全言語・全購入種別",
-      "genres": [
-        "アクション",
-        "アドベンチャー"
-      ],
-      "tags": [],
-      "supportedLanguages": "英語 * , フランス語 * , イタリア語 * , ドイツ語 * , スペイン語 - スペイン * , アラビア語, スペイン語－ラテンアメリカ * , ポルトガル語－ブラジル * , ポーランド語, ロシア語 * , 中国語（簡体字） * , 中国語（繁体字）, 日本語 * , 韓国語 * * フル音声対応言語",
-      "japaneseSupported": true,
-      "description": "『プラグマタ』はカプコンが贈る完全新作タイトル。 パズルとアクションが融合した、新感覚のSFアクションアドベンチャーです。月で遭難した調査員\"ヒュー\"と、アンドロイドの少女\"ディアナ\"。AIに支配された近未来の月面世界を舞台に、二人は互いの力を頼りに地球への帰還を目指します。",
-      "aiSummary": null,
-      "categories": [
-        "セール"
-      ],
-      "groups": [
-        "specials"
-      ],
-      "ranks": {
-        "specials": 9
-      },
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "detailsFetchedAt": "2026-12-25T00:24:38.643Z",
-      "reviewsFetchedAt": null,
-      "reviewStatus": "unavailable"
-    },
-    {
-      "id": "steam-5564230",
-      "appId": 5564230,
-      "kind": "game",
-      "title": "MouseJailer",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5564230/d71054ba6d58b9f4cf04d6b90e5569eaa77b649b/header.jpg?t=1798141384",
-      "steamUrl": "https://store.steampowered.com/app/5564230/",
-      "releaseDate": "2026年12月24日",
-      "comingSoon": false,
-      "originalPrice": 1400,
-      "currentPrice": 1120,
-      "currency": "JPY",
-      "discountPercent": 20,
-      "saleEndsAt": null,
-      "offerType": "discount",
-      "reviewLabel": null,
-      "reviewCount": null,
-      "positivePercent": null,
-      "reviewScope": "全言語・全購入種別",
-      "genres": [
-        "ユーティリティ"
-      ],
-      "tags": [],
-      "supportedLanguages": "英語",
-      "japaneseSupported": false,
-      "description": "Cursor-locking utility with mixed-DPI support for multi-monitor setups. Lock your mouse to any monitor, window, or custom rectangular/circular region, temporarily bypass with a key hold, and trigger saved jails via hotkeys or CLI.",
-      "aiSummary": null,
-      "categories": [
-        "新作",
-        "セール"
-      ],
-      "groups": [
-        "new_releases"
-      ],
-      "ranks": {
-        "new_releases": 9
-      },
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "detailsFetchedAt": "2026-12-25T00:24:38.643Z",
-      "reviewsFetchedAt": null,
-      "reviewStatus": "unavailable"
-    },
-    {
-      "id": "steam-3681610",
-      "appId": 3681610,
-      "kind": "game",
-      "title": "ドラゴンクエストモンスターズ４ 枯れ木の国のビアンカ・フローラ",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681610/5992f8dd7390eb6e641437ff0af6f3b32d3ff054/header_japanese.jpg?t=1796736542",
-      "steamUrl": "https://store.steampowered.com/app/3681610/",
-      "releaseDate": "2026年12月3日",
-      "comingSoon": false,
-      "originalPrice": 7700,
-      "currentPrice": 7700,
-      "currency": "JPY",
-      "discountPercent": 0,
-      "saleEndsAt": null,
-      "offerType": null,
-      "reviewLabel": null,
-      "reviewCount": null,
-      "positivePercent": null,
-      "reviewScope": "全言語・全購入種別",
-      "genres": [
-        "アクション",
-        "アドベンチャー",
-        "RPG"
-      ],
-      "tags": [],
-      "supportedLanguages": "英語 * , フランス語, イタリア語, ドイツ語, スペイン語 - スペイン, 中国語（簡体字）, 中国語（繁体字）, 日本語 * , 韓国語 * フル音声対応言語",
-      "japaneseSupported": true,
-      "description": "「ドラゴンクエスト」シリーズに登場するさまざまなモンスターたちを仲間にして育成・配合し、モンスター同士の迫力あるバトルが楽しめるRPGです。 本作ではビアンカとフローラという2人の少女が、モンスターと心を通わせる「モンスターマスター」となって、新たな冒険の旅を繰り広げます。",
-      "aiSummary": null,
-      "categories": [
-        "話題"
-      ],
-      "groups": [
-        "top_sellers"
-      ],
-      "ranks": {
-        "top_sellers": 10
-      },
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "detailsFetchedAt": "2026-12-25T00:24:38.643Z",
-      "reviewsFetchedAt": null,
-      "reviewStatus": "unavailable"
-    },
-    {
-      "id": "steam-2909400",
-      "appId": 2909400,
-      "kind": "game",
-      "title": "FINAL FANTASY VII REBIRTH",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/64a1006a85342c7d3e4b1e1b8e562fee2dc86578/header.jpg?t=1793774936",
-      "steamUrl": "https://store.steampowered.com/app/2909400/",
-      "releaseDate": "2025年1月23日",
-      "comingSoon": false,
-      "originalPrice": 6578,
-      "currentPrice": 986,
-      "currency": "JPY",
-      "discountPercent": 85,
-      "saleEndsAt": "2027-01-04T18:00:00.000Z",
-      "offerType": "discount",
-      "reviewLabel": null,
-      "reviewCount": null,
-      "positivePercent": null,
-      "reviewScope": "全言語・全購入種別",
-      "genres": [
-        "アクション",
-        "アドベンチャー",
-        "RPG"
-      ],
-      "tags": [],
-      "supportedLanguages": "英語 * , フランス語 * , イタリア語, ドイツ語 * , スペイン語 - スペイン, 日本語 * , 韓国語, ポルトガル語－ブラジル, 中国語（簡体字）, スペイン語－ラテンアメリカ, 中国語（繁体字） * フル音声対応言語",
-      "japaneseSupported": true,
-      "description": "魔晄都市ミッドガルを脱出したクラウドたちは広大な世界に旅立つ。 新たに語られるストーリー、広大な世界での自由な冒険、仲間との絆が深まるバトル―― 『FINAL FANTASY VII REMAKE』から、さらに進化したゲーム体験が再誕する。",
+      "description": "うらぶれた街、ハイランド・ポイントでさまざまな麻薬を製造して売りさばき、しがない麻薬密売人から麻薬王へ。物件や店舗、手下などを増やして自分の帝国を拡大せよ。",
       "aiSummary": null,
       "categories": [
         "セール"
@@ -1294,44 +1251,42 @@
       "ranks": {
         "specials": 10
       },
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "detailsFetchedAt": "2026-12-25T00:24:38.643Z",
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "detailsFetchedAt": "2026-12-26T00:18:13.662Z",
       "reviewsFetchedAt": null,
       "reviewStatus": "unavailable"
     },
     {
-      "id": "steam-4979060",
-      "appId": 4979060,
+      "id": "steam-5785770",
+      "appId": 5785770,
       "kind": "game",
-      "title": "END_LINE_65",
-      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4979060/59efbeecf03d5da64bcc707b264827807d6b1afa/header.jpg?t=1798140908",
-      "steamUrl": "https://store.steampowered.com/app/4979060/",
-      "releaseDate": "2026年12月24日",
+      "title": "A Lot of Snow",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5785770/693e532be371a29f8400902dd667e44ffc28764c/header.jpg?t=1798228391",
+      "steamUrl": "https://store.steampowered.com/app/5785770/",
+      "releaseDate": "2026年12月25日",
       "comingSoon": false,
-      "originalPrice": 0,
-      "currentPrice": 0,
+      "originalPrice": 705,
+      "currentPrice": 634,
       "currency": "JPY",
-      "discountPercent": 0,
+      "discountPercent": 10,
       "saleEndsAt": null,
-      "offerType": "free-to-play",
+      "offerType": "discount",
       "reviewLabel": null,
       "reviewCount": null,
       "positivePercent": null,
       "reviewScope": "全言語・全購入種別",
       "genres": [
-        "アクション",
-        "カジュアル",
         "インディー",
-        "レース",
-        "無料プレイ"
+        "シミュレーション"
       ],
       "tags": [],
-      "supportedLanguages": "英語",
-      "japaneseSupported": false,
-      "description": "LAST LINE STANDING: Solo survival mode for a classic hi-score chasing arcade experience and a variety of multiplayer modes including deathmatch, CTF, color wars, and more. Import headlineGG and boxoutGG cards to customize your racer and bik",
+      "supportedLanguages": "英語, フランス語, イタリア語, ドイツ語, スペイン語 - スペイン, ブルガリア語, チェコ語, デンマーク語, オランダ語, フィンランド語, ギリシャ語, ハンガリー語, インドネシア語, 日本語, マレー語, ノルウェー語, ポーランド語, ポルトガル語－ポルトガル, ルーマニア語, ロシア語, スウェーデン語, トルコ語, ウクライナ語, ポルトガル語－ブラジル, スペイン語－ラテンアメリカ, 中国語（簡体字）, 韓国語, タイ語, 中国語（繁体字）, ベトナム語",
+      "japaneseSupported": true,
+      "description": "Frost Martの駐車場が雪に埋もれた。さあ、仕事の時間だ！雪を片付けて燃やしてお金に換え、どんどん大きなマシンをアンロックしよう。リラックスできて気持ちいい成長ループで、Frost Martのヒーローになろう。ソロでも、みんなとでもプレイ可能（最大4人）。",
       "aiSummary": null,
       "categories": [
-        "新作"
+        "新作",
+        "セール"
       ],
       "groups": [
         "new_releases"
@@ -1339,53 +1294,604 @@
       "ranks": {
         "new_releases": 10
       },
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "detailsFetchedAt": "2026-12-25T00:24:38.643Z",
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "detailsFetchedAt": "2026-12-26T00:18:13.662Z",
+      "reviewsFetchedAt": null,
+      "reviewStatus": "unavailable"
+    },
+    {
+      "id": "steam-5335700",
+      "appId": 5335700,
+      "kind": "game",
+      "title": "深緑の雫の中で",
+      "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335700/a222fe0bd7cc8b3dbe1da9a40b49bb4dd6fcc32f/header_japanese.jpg?t=1796488801",
+      "steamUrl": "https://store.steampowered.com/app/5335700/",
+      "releaseDate": "2026年12月27日",
+      "comingSoon": true,
+      "originalPrice": null,
+      "currentPrice": null,
+      "currency": null,
+      "discountPercent": 0,
+      "saleEndsAt": null,
+      "offerType": null,
+      "reviewLabel": null,
+      "reviewCount": null,
+      "positivePercent": null,
+      "reviewScope": "全言語・全購入種別",
+      "genres": [
+        "シミュレーション"
+      ],
+      "tags": [],
+      "supportedLanguages": "英語, 日本語",
+      "japaneseSupported": true,
+      "description": "デスクトップの片隅で、魚や池の生き物たちを眺める観賞・放置ゲーム。季節と時間の移ろいを楽しみましょう。",
+      "aiSummary": null,
+      "categories": [
+        "新作"
+      ],
+      "groups": [
+        "coming_soon"
+      ],
+      "ranks": {
+        "coming_soon": 10
+      },
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "detailsFetchedAt": "2026-12-26T00:18:13.662Z",
       "reviewsFetchedAt": null,
       "reviewStatus": "unavailable"
     }
   ],
   "articles": [
     {
-      "id": "4d4926e4e7c0bf5b5172",
+      "id": "c8dda2b6c1d4529c0538",
       "kind": "article",
-      "title": "PS5のディスク生産終了まで約1年。ディスクで“所有”できるゲームとは，実際どんなものなのか？",
-      "link": "https://www.4gamer.net/games/999/G999903/20261208033",
-      "snippet": "SIEがPlayStation向け新作ゲームのディスク生産を2028年1月に終了すると発表したことは衝撃的なニュースだった。だが実際のところ，現在販売されているタイトルのディスクに収録されているデータ（＝プレイヤーが所有できるゲーム）はどんなものなのだろうか？ 3タイトルで検証してみた。",
-      "timestamp": 1798153200000,
-      "sourceId": "4gamer",
-      "sourceName": "4Gamer.net",
+      "title": "タイムループ殺し屋FPS『DEATHLOOP』24時間限定で無料配布中、Epic Gamesストアにて。定価8778円の大作がタダ",
+      "link": "https://automaton-media.com/articles/newsjp/20261225-487244",
+      "snippet": "Epic Gamesストアにて12月26日、『DEATHLOOP』の無料配布が開始された。配布期間は12月27日午前1時まで。",
+      "timestamp": 1798214407000,
+      "sourceId": "automaton",
+      "sourceName": "AUTOMATON",
       "sources": [
         {
-          "name": "4Gamer.net",
-          "link": "https://www.4gamer.net/games/999/G999903/20261208033"
+          "name": "AUTOMATON",
+          "link": "https://automaton-media.com/articles/newsjp/20261225-487244"
         }
       ],
       "categories": [
-        "ニュース"
+        "ニュース",
+        "セール"
       ],
-      "offerType": null,
-      "gameTitles": [],
+      "offerType": "giveaway-reported",
+      "gameTitles": [
+        "DEATHLOOP"
+      ],
       "releaseDate": null,
       "saleInfo": null,
       "eventPeriod": null,
       "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
       "relatedAppIds": []
     },
     {
-      "id": "e3d803f77ade056075ed",
+      "id": "f7b42b1aad364ce2719a",
       "kind": "article",
-      "title": "韓国人の2人に1人はもうゲームを遊ばない？ ゲーム利用率48.2％で4年連続下落。AI利用に対して否定的な意見を持つのはわずか2割未満……302ページの年次調査から，韓国ゲーム市場を読み解いてみる",
-      "link": "https://www.4gamer.net/games/991/G999101/20261224006",
-      "snippet": "韓国コンテンツ振興院（KOCCA）は2026年12月22日，年次報告書「2026ゲーム利用者調査」を公開した。今年の韓国のゲーム利用率は48.2％で，2022年の74.4％から4年連続の下落。縮む市場の内側で起きている構造変化を追いかけてみよう。",
-      "timestamp": 1798151400000,
+      "title": "「ペルソナ4 リバイバル」，雪の日に流れる楽曲「SNOWFLAKES -Revival-」の先行配信を開始。リリックビデオも公開",
+      "link": "https://www.4gamer.net/games/918/G091829/20261225073",
+      "snippet": "アトラスは本日（2026年12月25日），RPG「ペルソナ4リバイバル」に収録される楽曲「SNOWFLAKES-Revival-」の先行配信を開始した。「ペルソナ4」で雪の日に流れる楽曲を新たにアレンジしたもので，ボーカルは佐々木詩織さんが担当している。リリックビデオも公開された。",
+      "timestamp": 1798208804000,
       "sourceId": "4gamer",
       "sourceName": "4Gamer.net",
       "sources": [
         {
           "name": "4Gamer.net",
-          "link": "https://www.4gamer.net/games/991/G999101/20261224006"
+          "link": "https://www.4gamer.net/games/918/G091829/20261225073"
+        }
+      ],
+      "categories": [
+        "ニュース"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "ペルソナ4 リバイバル",
+        "SNOWFLAKES -Revival-"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "2d7565ae4410cc3d36bd",
+      "kind": "article",
+      "title": "PS5『地球防衛軍6.2』最新生放送まとめ。新生物「危険植物」の“ぞわぞわムーブ”初披露、既存ミッションも敵倍増リニューアル",
+      "link": "https://automaton-media.com/articles/newsjp/20261225-487229",
+      "snippet": "『地球防衛軍6.2 INVADERS FROM ANOTHER WORLD』の既存ミッションの変化、新たな敵「危険植物」に関する新情報を発表した。",
+      "timestamp": 1798206534000,
+      "sourceId": "automaton",
+      "sourceName": "AUTOMATON",
+      "sources": [
+        {
+          "name": "AUTOMATON",
+          "link": "https://automaton-media.com/articles/newsjp/20261225-487229"
+        }
+      ],
+      "categories": [
+        "ニュース"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "地球防衛軍6.2",
+        "危険植物"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "45a4833f487dcac19caf",
+      "kind": "article",
+      "title": "日本のインディーゲームをSteam特設ページで紹介。「JAPAN INDIE GAME 祭」に出展する発売済みの国産インディーゲームの募集がスタート",
+      "link": "https://www.4gamer.net/games/991/G999101/20261225071",
+      "snippet": "映像産業振興機構は本日（2026年12月25日），2027年3月にSteamで開催予定の「JAPANINDIEGAME祭」の出展受付を開始した。対象はSteamで発売済みの国産インディーゲームで，約50作品を募集する。出展は無料で，応募の締切は2027年1月25日23：59だ。",
+      "timestamp": 1798203619000,
+      "sourceId": "4gamer",
+      "sourceName": "4Gamer.net",
+      "sources": [
+        {
+          "name": "4Gamer.net",
+          "link": "https://www.4gamer.net/games/991/G999101/20261225071"
+        }
+      ],
+      "categories": [
+        "ニュース",
+        "新作"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "JAPAN INDIE GAME 祭"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "deffcb2fdce1673cdd74",
+      "kind": "article",
+      "title": "フロム・ソフトウェア，お年玉くじ付きニューイヤーカードの登録受付を開始。絵柄は「The Duskbloods」「ARMORED CORE PRISONER'S VIGIL」の2種類",
+      "link": "https://www.4gamer.net/games/897/G089770/20261225070",
+      "snippet": "フロム・ソフトウェアは本日（2026年12月25日），「ニューイヤーカードプレゼントキャンペーン2027」を開始した。登録すると，非売品のパーカーなどが当たるお年玉くじ付きのニューイヤーカードがメールで届く。絵柄は「TheDuskbloods」「ARMOREDCOREPRISONER'SVIGIL」の2種類だ。",
+      "timestamp": 1798201590000,
+      "sourceId": "4gamer",
+      "sourceName": "4Gamer.net",
+      "sources": [
+        {
+          "name": "4Gamer.net",
+          "link": "https://www.4gamer.net/games/897/G089770/20261225070"
+        }
+      ],
+      "categories": [
+        "ニュース"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "The Duskbloods",
+        "ARMORED CORE PRISONER'S VIGIL"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "31f94fa44a478e91f0bb",
+      "kind": "article",
+      "title": "PC＆スマホで遊べる「麻雀ファイトガール」の“コナステ版”が制作決定。事前登録特典の一部はアーケード版ですぐに使える",
+      "link": "https://www.4gamer.net/games/070/G107047/20261225067",
+      "snippet": "コナミアーケードゲームスは本日（2026年12月25日），コナステ版「麻雀ファイトガール」の制作決定を発表した。KONAMIIDを使えば，アーケード版とのデータ連動も可能だ。公式サイトでは事前登録を受け付けており，特典の一部は登録直後からアーケード版で使える。",
+      "timestamp": 1798199384000,
+      "sourceId": "4gamer",
+      "sourceName": "4Gamer.net",
+      "sources": [
+        {
+          "name": "4Gamer.net",
+          "link": "https://www.4gamer.net/games/070/G107047/20261225067"
+        }
+      ],
+      "categories": [
+        "ニュース"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "麻雀ファイトガール"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "865dd7929df458fe6bc0",
+      "kind": "article",
+      "title": "かわいくて少し不穏なゴシック探索ADV「絶滅博物館でお茶会を」，体験版をSteamで公開。主人公と謎の少女が不思議な世界を巡る",
+      "link": "https://www.4gamer.net/games/035/G103501/20261225045",
+      "snippet": "ていら氏は本日，PC用ソフト「絶滅博物館でお茶会を」の体験版をSteamで公開した。本作は，絶滅生物たちが暮らす秘密の世界を巡る，かわいくて少し不穏なゴシック探索ADVだ。",
+      "timestamp": 1798195342000,
+      "sourceId": "4gamer",
+      "sourceName": "4Gamer.net",
+      "sources": [
+        {
+          "name": "4Gamer.net",
+          "link": "https://www.4gamer.net/games/035/G103501/20261225045"
+        }
+      ],
+      "categories": [
+        "ニュース"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "絶滅博物館でお茶会を"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "fb0fce464ed3dcaed2b8",
+      "kind": "article",
+      "title": "ローグライトアクション「封神演義 逆命承天」をジャンプフェスタ2027で世界最速試遊。霊獣と空を駆け，宝貝を撃ち合う原作さながらの“宝貝合戦”が楽しめた",
+      "link": "https://www.4gamer.net/games/041/G104119/20261222011",
+      "snippet": "2026年12月19日，20日に千葉・幕張メッセにて開催された「ジャンプフェスタ2027」の集英社ゲームズブースをレポートしよう。ブースでは，「封神演義逆命承天」の世界最速試遊のほか，対戦型サバイバルゲーム「呪術廻戦RUMBLE:SURVIVATON」の試遊などが行われていた。",
+      "timestamp": 1798195195000,
+      "sourceId": "4gamer",
+      "sourceName": "4Gamer.net",
+      "sources": [
+        {
+          "name": "4Gamer.net",
+          "link": "https://www.4gamer.net/games/041/G104119/20261222011"
+        }
+      ],
+      "categories": [
+        "ニュース",
+        "イベント"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "封神演義 逆命承天"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "51186388ee29bee9943b",
+      "kind": "article",
+      "title": "「ぷよクエ」， “ゆくぷよくるぷよキャンペーン”を開催",
+      "link": "https://www.4gamer.net/games/202/G020261/20261225051",
+      "snippet": "",
+      "timestamp": 1798194731000,
+      "sourceId": "4gamer",
+      "sourceName": "4Gamer.net",
+      "sources": [
+        {
+          "name": "4Gamer.net",
+          "link": "https://www.4gamer.net/games/202/G020261/20261225051"
+        }
+      ],
+      "categories": [
+        "ニュース"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "ぷよクエ"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "021cb0ae5cbd94cac93b",
+      "kind": "article",
+      "title": "にじさんじ「ChroNoiR」のニューシングル「白夜城」が2027年1月27日発売決定。店舗別特典も発表",
+      "link": "https://www.4gamer.net/games/004/G100451/20261225053",
+      "snippet": "2026年12月25日，「にじさんじ」を運営するANYCOLORは，所属ライバーの叶と葛葉によるユニット「ChroNoiR」のニューシングルのタイトルが「白夜城」に決定したことを発表し，ジャケットや収録曲，販売ストア別の特典を公開した。",
+      "timestamp": 1798194532000,
+      "sourceId": "4gamer",
+      "sourceName": "4Gamer.net",
+      "sources": [
+        {
+          "name": "4Gamer.net",
+          "link": "https://www.4gamer.net/games/004/G100451/20261225053"
+        }
+      ],
+      "categories": [
+        "ニュース",
+        "新作"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "ChroNoiR",
+        "白夜城"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "9d66a70164f9a06fcb89",
+      "kind": "article",
+      "title": "実写群像劇ADV「シブヤスクランブルストーリーズ」，クラウドファンディングの支援額が開始7日目に1000万円突破。累計1億4000万円を超え，国内の完全新作ゲーム開発で最高記録を更新",
+      "link": "https://www.4gamer.net/games/905/G090534/20261225049",
+      "snippet": "イシイジロウ氏は本日，実写群像劇ADV「シブヤスクランブルストーリーズ」のクラウドファンディングで，支援額が募集開始から7日目に1000万円を突破したと発表した。過去3回分を含む累計支援額は1億4000万円を超えた。",
+      "timestamp": 1798194509000,
+      "sourceId": "4gamer",
+      "sourceName": "4Gamer.net",
+      "sources": [
+        {
+          "name": "4Gamer.net",
+          "link": "https://www.4gamer.net/games/905/G090534/20261225049"
+        }
+      ],
+      "categories": [
+        "ニュース",
+        "新作"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "シブヤスクランブルストーリーズ"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "42aed127f07e20e49be5",
+      "kind": "article",
+      "title": "「チェンクロ」，メインストーリー「ミレニアムの未来 III」を追加",
+      "link": "https://www.4gamer.net/games/223/G022384/20261225048",
+      "snippet": "",
+      "timestamp": 1798192898000,
+      "sourceId": "4gamer",
+      "sourceName": "4Gamer.net",
+      "sources": [
+        {
+          "name": "4Gamer.net",
+          "link": "https://www.4gamer.net/games/223/G022384/20261225048"
+        }
+      ],
+      "categories": [
+        "ニュース"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "チェンクロ",
+        "ミレニアムの未来 III"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "66a2910571ba20cd8788",
+      "kind": "article",
+      "title": "文化庁など主催、Steamの国産インディーゲームイベント「JAPAN INDIE GAME 祭」来年3月に開催へ。参加費無料",
+      "link": "https://automaton-media.com/articles/newsjp/20261225-487183",
+      "snippet": "日本のインディーゲーム作品を国内外のユーザーへ広く発信するSteam共同展示イベント「JAPAN INDIE GAME 祭」が実施される。",
+      "timestamp": 1798192336000,
+      "sourceId": "automaton",
+      "sourceName": "AUTOMATON",
+      "sources": [
+        {
+          "name": "AUTOMATON",
+          "link": "https://automaton-media.com/articles/newsjp/20261225-487183"
+        }
+      ],
+      "categories": [
+        "ニュース",
+        "イベント"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "JAPAN INDIE GAME 祭"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "dbbfc71d474df252043d",
+      "kind": "article",
+      "title": "緊急メンテ中のCygames『アイドルマスター シンデレラガールズ スターライトステージ（デレステ）』12月28日ついにサービス再開へ。AWS移行含む復旧作業が進行中",
+      "link": "https://automaton-media.com/articles/newsjp/20261225-487182",
+      "snippet": "Cygamesは12月25日、『アイドルマスター シンデレラガールズ スターライトステージ（デレステ）』について、12月28日のサービス再開を目指して復旧作業を進めていると告知した。",
+      "timestamp": 1798192062000,
+      "sourceId": "automaton",
+      "sourceName": "AUTOMATON",
+      "sources": [
+        {
+          "name": "AUTOMATON",
+          "link": "https://automaton-media.com/articles/newsjp/20261225-487182"
+        }
+      ],
+      "categories": [
+        "ニュース"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "アイドルマスター シンデレラガールズ スターライトステージ（デレステ）"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "f93a6e61b371e64bdb74",
+      "kind": "article",
+      "title": "心霊系配信者として都市伝説「ワタヌキさん」の真相を確かめる。一人称視点の3Dホラーゲーム「怖録」，早期アクセスを開始",
+      "link": "https://www.4gamer.net/games/070/G107045/20261225043",
+      "snippet": "アイロリ・エンタテインメントは本日，PC用ソフト「怖録」の早期アクセスを開始した。本作は，心霊系配信者として都市伝説「ワタヌキさん」の真相を確かめる一人称視点の3Dホラーゲームだ。",
+      "timestamp": 1798191750000,
+      "sourceId": "4gamer",
+      "sourceName": "4Gamer.net",
+      "sources": [
+        {
+          "name": "4Gamer.net",
+          "link": "https://www.4gamer.net/games/070/G107045/20261225043"
+        }
+      ],
+      "categories": [
+        "ニュース"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "ワタヌキさん",
+        "怖録"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "cd7b11d95468c3cb1c35",
+      "kind": "article",
+      "title": "「ガーディアンヒーローズ」「ダイナマイト刑事」のサウンドトラックが配信中",
+      "link": "https://www.4gamer.net/games/991/G999109/20261225040",
+      "snippet": "",
+      "timestamp": 1798191711000,
+      "sourceId": "4gamer",
+      "sourceName": "4Gamer.net",
+      "sources": [
+        {
+          "name": "4Gamer.net",
+          "link": "https://www.4gamer.net/games/991/G999109/20261225040"
+        }
+      ],
+      "categories": [
+        "ニュース"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "ガーディアンヒーローズ",
+        "ダイナマイト刑事"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "6bf8ed8bb2aa54b61e2e",
+      "kind": "article",
+      "title": "「P5X」，Ver.5.1アップデートで「P3R」のエリザベスが登場",
+      "link": "https://www.4gamer.net/games/693/G069335/20261225039",
+      "snippet": "",
+      "timestamp": 1798190943000,
+      "sourceId": "4gamer",
+      "sourceName": "4Gamer.net",
+      "sources": [
+        {
+          "name": "4Gamer.net",
+          "link": "https://www.4gamer.net/games/693/G069335/20261225039"
+        }
+      ],
+      "categories": [
+        "ニュース"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "P5X",
+        "P3R"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "56a107dead45a7bc8140",
+      "kind": "article",
+      "title": "「WePlay Expo JAPAN 2027」，「インディー出展」のエントリー受付を開始",
+      "link": "https://www.4gamer.net/games/991/G999110/20261225035",
+      "snippet": "WePlayExpoJAPAN実行委員会は，2027年4月2日から4日まで幕張メッセで開催するゲームとカルチャーの祭典「WePlayExpoJAPAN2027」について，「インディー出展」のエントリー受付を開始した。",
+      "timestamp": 1798190718000,
+      "sourceId": "4gamer",
+      "sourceName": "4Gamer.net",
+      "sources": [
+        {
+          "name": "4Gamer.net",
+          "link": "https://www.4gamer.net/games/991/G999110/20261225035"
+        }
+      ],
+      "categories": [
+        "ニュース"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "WePlay Expo JAPAN 2027",
+        "インディー出展"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "e50b8bf1bdfc09acf83c",
+      "kind": "article",
+      "title": "Switch2用ゲームパッドやPC用レバーレスコントローラが入ったホリの福袋3種類の予約受付を開始。各150セット限定",
+      "link": "https://www.4gamer.net/games/999/G999902/20261225037",
+      "snippet": "2026年12月25日，ホリは，同社製のゲーム周辺機器を詰め合わせた「HORIの福袋2027」の予約受付を，直販サイト「ホリストア」で開始した。ラインナップは全3種類で，それぞれ150セット限定となる。",
+      "timestamp": 1798190560000,
+      "sourceId": "4gamer",
+      "sourceName": "4Gamer.net",
+      "sources": [
+        {
+          "name": "4Gamer.net",
+          "link": "https://www.4gamer.net/games/999/G999902/20261225037"
         }
       ],
       "categories": [
@@ -1397,7 +1903,606 @@
       "saleInfo": null,
       "eventPeriod": null,
       "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "e6823930eaa8ac8ec8fb",
+      "kind": "article",
+      "title": "「NGS ver.2」，クリスマスの特別実況生放送を本日20：00に配信",
+      "link": "https://www.4gamer.net/games/521/G052100/20261225036",
+      "snippet": "",
+      "timestamp": 1798190507000,
+      "sourceId": "4gamer",
+      "sourceName": "4Gamer.net",
+      "sources": [
+        {
+          "name": "4Gamer.net",
+          "link": "https://www.4gamer.net/games/521/G052100/20261225036"
+        }
+      ],
+      "categories": [
+        "ニュース"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "NGS ver.2"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "80bab55783cfa0b26b62",
+      "kind": "article",
+      "title": "ゲームはないのにPVできた。AIビジュアル制作エンジン「TapNow」で冒険者ギルドを作ったら，猛烈にゲームが作りたくなった【PR】",
+      "link": "https://www.4gamer.net/games/991/G999101/20261221029",
+      "snippet": "AIビジュアルコンテンツ制作エンジン「TapNow」は，多彩なクリエイティブ機能が詰まった生成AIサービスだ。画像・動画の生成はもちろん，3Dワールドも声だけで構築できる。今回は，脳内にあった“冒険者ギルド”を再現し，PVを作ってみた。",
+      "timestamp": 1798189200000,
+      "sourceId": "4gamer",
+      "sourceName": "4Gamer.net",
+      "sources": [
+        {
+          "name": "4Gamer.net",
+          "link": "https://www.4gamer.net/games/991/G999101/20261221029"
+        }
+      ],
+      "categories": [
+        "ニュース"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "TapNow"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "98c9e2864fdaa28fc768",
+      "kind": "article",
+      "title": "「ワロタ、俺の家のとなり魔王城www」，2027年11月頃の製品版発売に向けたロードマップを公開。第2章やクリエイトモードの追加も",
+      "link": "https://www.4gamer.net/games/002/G100241/20261225015",
+      "snippet": "ワンオアエイトは本日，早期アクセス中の「ワロタ、俺の家のとなり魔王城www」について，2027年11月頃の製品版発売に向けたロードマップを公開した。5月頃に第2章とほかのプレイヤーの村を訪問できる機能，7月頃にクリエイトモードや服の制作機能を追加する予定だ。",
+      "timestamp": 1798189200000,
+      "sourceId": "4gamer",
+      "sourceName": "4Gamer.net",
+      "sources": [
+        {
+          "name": "4Gamer.net",
+          "link": "https://www.4gamer.net/games/002/G100241/20261225015"
+        }
+      ],
+      "categories": [
+        "ニュース",
+        "新作"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "ワロタ、俺の家のとなり魔王城www"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "0f0d68072bcbaee89fb6",
+      "kind": "article",
+      "title": "スマホ向けRPG「SNKクロスオーバー」，本日サービス開始。草薙京，テリー・ボガード，ナコルルら歴代キャラ50人以上からチームを編成",
+      "link": "https://www.4gamer.net/games/061/G106184/20261225034",
+      "snippet": "INDEXGは本日，スマートフォンアプリ「SNKクロスオーバー」の正式サービスを開始した。本作は，「THEKINGOFFIGHTERS」「餓狼伝説」「サムライスピリッツ」など，SNKの歴代作品から50人以上のキャラクターが集まるRPGだ。異なる作品のキャラクターでチームを組める。",
+      "timestamp": 1798189081000,
+      "sourceId": "4gamer",
+      "sourceName": "4Gamer.net",
+      "sources": [
+        {
+          "name": "4Gamer.net",
+          "link": "https://www.4gamer.net/games/061/G106184/20261225034"
+        }
+      ],
+      "categories": [
+        "ニュース"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "SNKクロスオーバー"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "e914cf3d32cd4e3f5632",
+      "kind": "article",
+      "title": "際限なく増殖する少女と，彼女を殺すために送り込まれた兵器の物語。大量殲滅ローグライトFPS「NECROFESTMASSACRE」，2027年1月5日に発売予定",
+      "link": "https://www.4gamer.net/games/070/G107040/20261225029",
+      "snippet": "Crush-vAdinは，PC向けローグライトFPS「NECROFESTMASSACRE」を2027年1月5日に発売すると発表した。四脚の殺害兵器「炎腔の巫女」を操り，際限なく増殖する少女「蛆姫リリィ」を1万体撃破する。",
+      "timestamp": 1798188839000,
+      "sourceId": "4gamer",
+      "sourceName": "4Gamer.net",
+      "sources": [
+        {
+          "name": "4Gamer.net",
+          "link": "https://www.4gamer.net/games/070/G107040/20261225029"
+        }
+      ],
+      "categories": [
+        "ニュース",
+        "新作"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "NECROFESTMASSACRE"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "5f4ce821d9699cf8e07d",
+      "kind": "article",
+      "title": "『パズドラ』の放置ゲーム『タスクバー＆ドラゴンズ』来年3月に「Steamコミュニティマーケット」対応へ。売れるし買える、みんなやりたかったやつ",
+      "link": "https://automaton-media.com/articles/newsjp/20261225-487172",
+      "snippet": "2027年3月上旬には、Steamコミュニティマーケットへの対応が予定されているという。",
+      "timestamp": 1798188483000,
+      "sourceId": "automaton",
+      "sourceName": "AUTOMATON",
+      "sources": [
+        {
+          "name": "AUTOMATON",
+          "link": "https://automaton-media.com/articles/newsjp/20261225-487172"
+        }
+      ],
+      "categories": [
+        "ニュース"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "パズドラ",
+        "タスクバー＆ドラゴンズ",
+        "Steamコミュニティマーケット"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "20d829df3d7fe71d1f7e",
+      "kind": "article",
+      "title": "『白銀の城』のドジっ子メイド「フウ」の“ちゃんと強い”戦法が話題に。顔面全弾ブチ込み反復縦跳び",
+      "link": "https://automaton-media.com/articles/newsjp/20261225-487145",
+      "snippet": "『白銀の城』のプレイアブルキャラのひとり「フウ」について、再び一風変わった戦法が編み出された。実用的なテクニックに加え見た目のインパクトも相まって、SNS上で話題となっている。",
+      "timestamp": 1798187961000,
+      "sourceId": "automaton",
+      "sourceName": "AUTOMATON",
+      "sources": [
+        {
+          "name": "AUTOMATON",
+          "link": "https://automaton-media.com/articles/newsjp/20261225-487145"
+        }
+      ],
+      "categories": [
+        "ニュース",
+        "話題"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "白銀の城",
+        "フウ"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "8cf3eeb574907e42ca5b",
+      "kind": "article",
+      "title": "『スーパーマリオブラザーズ』、AIによって「1分でいきなりエンディング」バグが発見される。RTA界も騒然、ただし“クリア”と呼べるか否か",
+      "link": "https://automaton-media.com/articles/newsjp/20261225-487147",
+      "snippet": "エンディングに到達するまでのタイムを4分近く更新可能な「任意コード実行（ACE）」バグが発見され、コミュニティを騒がせている。",
+      "timestamp": 1798185000000,
+      "sourceId": "automaton",
+      "sourceName": "AUTOMATON",
+      "sources": [
+        {
+          "name": "AUTOMATON",
+          "link": "https://automaton-media.com/articles/newsjp/20261225-487147"
+        }
+      ],
+      "categories": [
+        "ニュース"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "スーパーマリオブラザーズ",
+        "1分でいきなりエンディング"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "20d4dfaffb96fd3d8d25",
+      "kind": "article",
+      "title": "Steamの積みゲーを本気で崩そうと「1年で160本以上クリア」したゲーマーあらわる。頭脳と根性のスパルタ消化術、なお今年買ったゲームは100本以上",
+      "link": "https://automaton-media.com/articles/newsjp/20261225-487135",
+      "snippet": "“積みゲー”消化に本気で取り組み、1年で160本以上をクリアしたプレイヤーが現れた。しかし、今年新たに購入したゲームは100本以上あるそうだ。",
+      "timestamp": 1798184061000,
+      "sourceId": "automaton",
+      "sourceName": "AUTOMATON",
+      "sources": [
+        {
+          "name": "AUTOMATON",
+          "link": "https://automaton-media.com/articles/newsjp/20261225-487135"
+        }
+      ],
+      "categories": [
+        "ニュース"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "1年で160本以上クリア"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "209d97a78fcc6fc10325",
+      "kind": "article",
+      "title": "VTuber特化のAWUがSteam向けに「3つのゲームブランド」を一挙新設。VTuberと広げる新レーベル、“パーティーゲームのパブリッシング”もがっつり支援",
+      "link": "https://automaton-media.com/articles/newsjp/20261225-487132",
+      "snippet": "AWUは12月25日、Steamで展開する3つのゲームブランドを新設した。自社開発だけでなく、作品のパブリッシングを手がけるブランドもあるという。",
+      "timestamp": 1798180114000,
+      "sourceId": "automaton",
+      "sourceName": "AUTOMATON",
+      "sources": [
+        {
+          "name": "AUTOMATON",
+          "link": "https://automaton-media.com/articles/newsjp/20261225-487132"
+        }
+      ],
+      "categories": [
+        "ニュース"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "3つのゲームブランド"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "13313e596b1a6463ea0e",
+      "kind": "article",
+      "title": "最大4人協力・“地球まるごと皮むき”ゲーム『Peel the Earth』発表。緑の大地がどんどん茶色く、素手から始める壮大すぎ環境破壊労働",
+      "link": "https://automaton-media.com/articles/newsjp/20261225-487122",
+      "snippet": "kohlgamesは12月24日、『Peel the Earth』を発表した。",
+      "timestamp": 1798173404000,
+      "sourceId": "automaton",
+      "sourceName": "AUTOMATON",
+      "sources": [
+        {
+          "name": "AUTOMATON",
+          "link": "https://automaton-media.com/articles/newsjp/20261225-487122"
+        }
+      ],
+      "categories": [
+        "ニュース",
+        "新作"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "Peel the Earth"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "82daa43c6b6c72e66c9c",
+      "kind": "article",
+      "title": "「圧倒的に好評」な個性派ダンスバトル『亜電』の続編、『萌学亜電』発表。今度はダンスの力で学園から脱出",
+      "link": "https://automaton-media.com/articles/newsjp/20261225-487112",
+      "snippet": "鷹館氏は12月25日、『萌学亜電』を発表した。本作は2024年12月にリリースされたSFダンスバトル『亜電』の続編となる。",
+      "timestamp": 1798172078000,
+      "sourceId": "automaton",
+      "sourceName": "AUTOMATON",
+      "sources": [
+        {
+          "name": "AUTOMATON",
+          "link": "https://automaton-media.com/articles/newsjp/20261225-487112"
+        }
+      ],
+      "categories": [
+        "ニュース",
+        "好評",
+        "新作"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "圧倒的に好評",
+        "亜電",
+        "萌学亜電"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "2b24a18587a9ba48c148",
+      "kind": "article",
+      "title": "協力マルチ対応の新たなゾンビサバイバル『Zeverland』来年2月17日早期アクセス配信へ。日用品から珍武器DIY、“武装キャンピングカー”で終末世界を駆け抜ける",
+      "link": "https://automaton-media.com/articles/newsjp/20261225-487101",
+      "snippet": "Quantum Quirksは12月24日、『Zeverland』を2027年2月17日に早期アクセス配信すると発表した。",
+      "timestamp": 1798170304000,
+      "sourceId": "automaton",
+      "sourceName": "AUTOMATON",
+      "sources": [
+        {
+          "name": "AUTOMATON",
+          "link": "https://automaton-media.com/articles/newsjp/20261225-487101"
+        }
+      ],
+      "categories": [
+        "ニュース"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "Zeverland"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "0d925bd376c824a0bf78",
+      "kind": "article",
+      "title": "SNKオールスターRPG『SNKクロスオーバー』は、コンテンツ何でもありで“もはやカオス”。京もテリーも舞もアテナも、1チームに詰め込んで戦闘・探索・デート",
+      "link": "https://automaton-media.com/articles/newsjp/snkco-20261225-486817",
+      "snippet": "『SNKクロスオーバー』の先行プレイレポートをお届けする。",
+      "timestamp": 1798168281000,
+      "sourceId": "automaton",
+      "sourceName": "AUTOMATON",
+      "sources": [
+        {
+          "name": "AUTOMATON",
+          "link": "https://automaton-media.com/articles/newsjp/snkco-20261225-486817"
+        }
+      ],
+      "categories": [
+        "ニュース"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "SNKクロスオーバー"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "950b56a050f71f58bcb5",
+      "kind": "article",
+      "title": "基本プレイ無料『白銀の城』の事件では推理をミスると偽エンディング、“推しキャラ”すら安全じゃない。太ももやタイツとスリルが入り混じるガチミステリー",
+      "link": "https://automaton-media.com/articles/columnjp/20261225-487061",
+      "snippet": "『白銀の城』のストーリーやサブクエストの“容赦ない作り”に肝を冷やすことになった。",
+      "timestamp": 1798167608000,
+      "sourceId": "automaton",
+      "sourceName": "AUTOMATON",
+      "sources": [
+        {
+          "name": "AUTOMATON",
+          "link": "https://automaton-media.com/articles/columnjp/20261225-487061"
+        }
+      ],
+      "categories": [
+        "ニュース"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "白銀の城"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "c08544ad40bf84ce9433",
+      "kind": "article",
+      "title": "日テレの現実侵食系ミステリーゲーム『流出したドラマ台本』がっつり1650円引きセール中。『Her Story』風の映像検索に“本物の地上波ドラマ”まで絡んでくる不穏な謎解きARG",
+      "link": "https://automaton-media.com/articles/newsjp/20261225-487080",
+      "snippet": "日本テレビが展開するARGブランドMinibreak.は12月25日、ミステリーゲーム『流出したドラマ台本』の年末年始限定セールを開始した。",
+      "timestamp": 1798167601000,
+      "sourceId": "automaton",
+      "sourceName": "AUTOMATON",
+      "sources": [
+        {
+          "name": "AUTOMATON",
+          "link": "https://automaton-media.com/articles/newsjp/20261225-487080"
+        }
+      ],
+      "categories": [
+        "ニュース",
+        "セール"
+      ],
+      "offerType": "sale-reported",
+      "gameTitles": [
+        "流出したドラマ台本",
+        "Her Story"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "bf24041fc6150bf962f1",
+      "kind": "article",
+      "title": "『三國志 戦棋版』が挑む“SRPG×SLGの融合”とは？『ブリガンダイン アビス』プロデューサー・齋藤勝氏を迎えて掘り下げる、戦術と戦略の設計哲学",
+      "link": "https://automaton-media.com/articles/interviewsjp/sangokushi-brigandine-20261223-486730",
+      "snippet": "Qookka Gamesは12月1日、コーエーテクモゲームス『三國志14』の公式ライセンスを受けた基本プレイ無料のタクティカルRPG『三國志 戦棋版』をiOS/Android/Windows向けに正式リリースした。 『三 […]",
+      "timestamp": 1798167089000,
+      "sourceId": "automaton",
+      "sourceName": "AUTOMATON",
+      "sources": [
+        {
+          "name": "AUTOMATON",
+          "link": "https://automaton-media.com/articles/interviewsjp/sangokushi-brigandine-20261223-486730"
+        }
+      ],
+      "categories": [
+        "ニュース"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "三國志 戦棋版",
+        "ブリガンダイン アビス"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "ae7641ec106831fed6ce",
+      "kind": "article",
+      "title": "Nintendo Switch 2/Switchの新作もお安い「新春セール」12月28日より開催へ。激レア『マインクラフト』や、『ゼルダ無双 封印戦記』『FFレゾナンス』などがセール対象に",
+      "link": "https://automaton-media.com/articles/newsjp/20261225-487050",
+      "snippet": "任天堂は12月25日、ニンテンドーeショップ・Nintendo Storeにて、「ニンテンドーeショップ 新春セール」を12月28日から開催すると発表した。",
+      "timestamp": 1798163031000,
+      "sourceId": "automaton",
+      "sourceName": "AUTOMATON",
+      "sources": [
+        {
+          "name": "AUTOMATON",
+          "link": "https://automaton-media.com/articles/newsjp/20261225-487050"
+        }
+      ],
+      "categories": [
+        "ニュース",
+        "新作",
+        "セール"
+      ],
+      "offerType": "sale-reported",
+      "gameTitles": [
+        "新春セール",
+        "マインクラフト",
+        "ゼルダ無双 封印戦記",
+        "FFレゾナンス"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "654647a1d4e0bb5ff533",
+      "kind": "article",
+      "title": "ニンテンドープリペイドカード9000円をコンビニで買うとさらに1000円分もらえるキャンペーン、なんと2年ぶりに開催へ。セブン、ファミマ、ローソンにて",
+      "link": "https://automaton-media.com/articles/newsjp/20261225-487053",
+      "snippet": "セブン‐イレブン、ファミリーマート、ローソンのコンビニエンスストアにて、ニンテンドープリペイドカードを対象とした期間限定キャンペーンが12月28日より開催されることが発表された。",
+      "timestamp": 1798162851000,
+      "sourceId": "automaton",
+      "sourceName": "AUTOMATON",
+      "sources": [
+        {
+          "name": "AUTOMATON",
+          "link": "https://automaton-media.com/articles/newsjp/20261225-487053"
+        }
+      ],
+      "categories": [
+        "ニュース"
+      ],
+      "offerType": null,
+      "gameTitles": [],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
+      "relatedAppIds": []
+    },
+    {
+      "id": "42573f54c9ac0dde0197",
+      "kind": "article",
+      "title": "アクションゲームの「1対多」がなんとかなるのは、実は“見えない順番待ち”があるから。『時オカ』のZ注目にも使われた、殺陣の流儀",
+      "link": "https://automaton-media.com/articles/newsjp/20261225-487043",
+      "snippet": "3Dアクションゲームでは、1対多の状況でも切り抜けられることが多い。袋叩きにされずに済むのは、ゲーム内での工夫があるという。",
+      "timestamp": 1798159270000,
+      "sourceId": "automaton",
+      "sourceName": "AUTOMATON",
+      "sources": [
+        {
+          "name": "AUTOMATON",
+          "link": "https://automaton-media.com/articles/newsjp/20261225-487043"
+        }
+      ],
+      "categories": [
+        "ニュース"
+      ],
+      "offerType": null,
+      "gameTitles": [
+        "1対多",
+        "時オカ"
+      ],
+      "releaseDate": null,
+      "saleInfo": null,
+      "eventPeriod": null,
+      "aiSummary": null,
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
       "relatedAppIds": []
     },
     {
@@ -1428,1082 +2533,7 @@
       "saleInfo": null,
       "eventPeriod": null,
       "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "c24c5fd004847c8b5246",
-      "kind": "article",
-      "title": "海外限定の「NEW」版も収録する「雷電I・II・DX COLLECTION」（仮称）の制作が決定。「ライデンファイターズ」3部作は本日Steamで発売",
-      "link": "https://www.4gamer.net/games/070/G107007/20261224044",
-      "snippet": "H2INTERACTIVEは本日（2026年12月24日），「雷電I・II・DXCOLLECTION」（仮称）の制作決定を発表した。「雷電」「雷電II」「雷電DX」の3作品について，海外限定の「NEW」版を含む計9バージョンが収録される。さらに，「ライデンファイターズ」3部作のSteam版も発売された。",
-      "timestamp": 1798122222000,
-      "sourceId": "4gamer",
-      "sourceName": "4Gamer.net",
-      "sources": [
-        {
-          "name": "4Gamer.net",
-          "link": "https://www.4gamer.net/games/070/G107007/20261224044"
-        }
-      ],
-      "categories": [
-        "ニュース",
-        "新作"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "NEW",
-        "雷電I・II・DX COLLECTION",
-        "ライデンファイターズ"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "addf2bd6890ef6bfdcb4",
-      "kind": "article",
-      "title": "傑作STG『雷電』初期三部作が蘇る『雷電I・II・DX COLLECTION（仮称）』発表。海外版も詰め込んだ「9バージョン」収録、便利機能なども搭載へ",
-      "link": "https://automaton-media.com/articles/newsjp/20261224-487016",
-      "snippet": "モスは12月24日、縦スクロール・シューティングゲーム『雷電I・II・DX COLLECTION（仮称）』を発表した。詳細は不明ながら、少なくともSteam向けには登場するものと思われる。",
-      "timestamp": 1798120146000,
-      "sourceId": "automaton",
-      "sourceName": "AUTOMATON",
-      "sources": [
-        {
-          "name": "AUTOMATON",
-          "link": "https://automaton-media.com/articles/newsjp/20261224-487016"
-        }
-      ],
-      "categories": [
-        "ニュース",
-        "新作"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "雷電",
-        "雷電I・II・DX COLLECTION（仮称）",
-        "9バージョン"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "fbe0eac3adbb1c5cd57c",
-      "kind": "article",
-      "title": "ブシロード，SBIホールディングスと資本業務提携。調達する約23億円はTCG事業に",
-      "link": "https://www.4gamer.net/games/999/G999905/20261224042",
-      "snippet": "ブシロードは本日（2026年12月24日），SBIホールディングスと資本業務提携契約を締結したことを発表した。SBIホールディングスはブシロードの株式を最大で10.04％取得し，ブシロードの主要株主となる見込みだ。ブシロードが第三者割当で調達する約23億円は，トレーディングカードゲーム事業に充てられる。",
-      "timestamp": 1798115991000,
-      "sourceId": "4gamer",
-      "sourceName": "4Gamer.net",
-      "sources": [
-        {
-          "name": "4Gamer.net",
-          "link": "https://www.4gamer.net/games/999/G999905/20261224042"
-        }
-      ],
-      "categories": [
-        "ニュース"
-      ],
-      "offerType": null,
-      "gameTitles": [],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "ef9cf6c6d27eef133c22",
-      "kind": "article",
-      "title": "注目の基本プレイ無料どうぶつライフシム『WonderPaws』来年1月21日よりベータテスト開催へ。もふもふ動物たちと大都市生活、薬を飲めば自分も“ケモノ化”",
-      "link": "https://automaton-media.com/articles/newsjp/20261224-486987",
-      "snippet": "Farlight Gamesは12月24日、都市型ライフシミュレーションゲーム『WonderPaws』のクローズドベータテストを2027年1月21日より実施するとし、参加者の募集を開始した。",
-      "timestamp": 1798113603000,
-      "sourceId": "automaton",
-      "sourceName": "AUTOMATON",
-      "sources": [
-        {
-          "name": "AUTOMATON",
-          "link": "https://automaton-media.com/articles/newsjp/20261224-486987"
-        }
-      ],
-      "categories": [
-        "ニュース"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "WonderPaws"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "9b01442237c8e2b8f635",
-      "kind": "article",
-      "title": "ゲームとアートを交錯させ，世界そのものを捉え直す試み。「NEW GAME ART ゲームをめぐる新しい芸術とその実践」（ゲーマーのためのブックガイド：第77回）",
-      "link": "https://www.4gamer.net/games/527/G052780/20261224036",
-      "snippet": "インディーゲームの隆盛によって，ゲームの“お約束”を逆手に取った作品が増えてきている。こうしたアートハウスゲームまたはゲームアートを通じて「ゲームとは何なのか？」を問うたのが，今回紹介する「NEWGAMEARTゲームをめぐる新しい芸術とその実践」である。",
-      "timestamp": 1798113600000,
-      "sourceId": "4gamer",
-      "sourceName": "4Gamer.net",
-      "sources": [
-        {
-          "name": "4Gamer.net",
-          "link": "https://www.4gamer.net/games/527/G052780/20261224036"
-        }
-      ],
-      "categories": [
-        "ニュース"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "NEW GAME ART ゲームをめぐる新しい芸術とその実践"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "54061d65393ea2319067",
-      "kind": "article",
-      "title": "「hololive Dreams」，自作譜面で対戦できる新モード「バラエティバトル」を12月25日に実装。26日からは最大100連分の無料ガチャがスタート",
-      "link": "https://www.4gamer.net/games/022/G102284/20261224041",
-      "snippet": "QualiArtsは2026年12月23日，リズム＆RPG「hololiveDreams」の公式番組で，12月25日に大型アップデートを実施すると発表した。新モード「バラエティバトル」では，ミスの少なさや入力の正確さなどを競う5つのルールで対戦できる。プレイヤーが作成した譜面も使用可能だ。",
-      "timestamp": 1798113016000,
-      "sourceId": "4gamer",
-      "sourceName": "4Gamer.net",
-      "sources": [
-        {
-          "name": "4Gamer.net",
-          "link": "https://www.4gamer.net/games/022/G102284/20261224041"
-        }
-      ],
-      "categories": [
-        "ニュース"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "hololive Dreams",
-        "バラエティバトル"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "df9a609bacccafdf97b1",
-      "kind": "article",
-      "title": "仲間と一緒に地球をまるごと剥がす。インクリメンタルゲーム「Peel the Earth」，体験版をSteamで公開",
-      "link": "https://www.4gamer.net/games/070/G107006/20261224038",
-      "snippet": "LoertingGamesは本日，kohlgamesが開発したPC用ソフト「PeeltheEarth」の体験版をSteamで公開した。最大4人で遊べる本作は，仲間とともに「地球をまるごと剥がす」という途方もない仕事に挑むゲームだ。",
-      "timestamp": 1798111418000,
-      "sourceId": "4gamer",
-      "sourceName": "4Gamer.net",
-      "sources": [
-        {
-          "name": "4Gamer.net",
-          "link": "https://www.4gamer.net/games/070/G107006/20261224038"
-        }
-      ],
-      "categories": [
-        "ニュース"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "Peel the Earth"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "3cfa6f833ae6135eb644",
-      "kind": "article",
-      "title": "『Slay the Spire 2』、通常アセンション10で「絶対に勝てないシード」が報告される。何をしても敗北待ったなし、強制“ほぼ無強化”一本道",
-      "link": "https://automaton-media.com/articles/newsjp/20261224-486977",
-      "snippet": "『Slay the Spire 2』 のアセンション10で「絶対に勝てないシード」が発見されたとして話題になっている。",
-      "timestamp": 1798110168000,
-      "sourceId": "automaton",
-      "sourceName": "AUTOMATON",
-      "sources": [
-        {
-          "name": "AUTOMATON",
-          "link": "https://automaton-media.com/articles/newsjp/20261224-486977"
-        }
-      ],
-      "categories": [
-        "ニュース"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "Slay the Spire 2",
-        "絶対に勝てないシード"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "0bfc88c20b630e3ec71e",
-      "kind": "article",
-      "title": "わしゃがなTVの最新動画では，レジェンドの安彦良和氏がゲスト出演。新マンガ誌「ON THE CORNER」の新作連載や「ガンダム」について語る",
-      "link": "https://www.4gamer.net/games/991/G999103/20261224010",
-      "snippet": "本日（2026年12月24日），声優の中村悠一さんと，フリーライターのマフィア梶田さんによるWeb番組「わしゃがなTV」の最新動画が公開された。今回は，ゲストに安彦良和氏を招いて，新マンガ誌「ONTHECORNER」でスタートする新連載について語ってもらう。",
-      "timestamp": 1798110000000,
-      "sourceId": "4gamer",
-      "sourceName": "4Gamer.net",
-      "sources": [
-        {
-          "name": "4Gamer.net",
-          "link": "https://www.4gamer.net/games/991/G999103/20261224010"
-        }
-      ],
-      "categories": [
-        "ニュース",
-        "新作"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "ON THE CORNER",
-        "ガンダム"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "d82a925ca88b8b8bf2b1",
-      "kind": "article",
-      "title": "「PUKEY GODDESS SHOT TRICK」，酒の悪魔「ファム・スール」1/7スケールフィギュアのデコマスを12月26日から開催のPOP UP STOREで展示",
-      "link": "https://www.4gamer.net/games/002/G100266/20261224033",
-      "snippet": "飲みサバイバルゲーム「PUKEYGODDESSSHOTTRICK」の「ファム・スール」1/7スケールフィギュアが，フリューのホビーブランド「F:NEX」で企画進行中だ。そのデコマスを神奈川・横浜スカイビルで2026年12月26日から開催の「PUKEYGODDESSSHOTTRICK」単独POPUPSTOREで展示する。",
-      "timestamp": 1798109289000,
-      "sourceId": "4gamer",
-      "sourceName": "4Gamer.net",
-      "sources": [
-        {
-          "name": "4Gamer.net",
-          "link": "https://www.4gamer.net/games/002/G100266/20261224033"
-        }
-      ],
-      "categories": [
-        "ニュース"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "PUKEY GODDESS SHOT TRICK",
-        "ファム・スール"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": [
-        4150720
-      ]
-    },
-    {
-      "id": "87664ab88535bba452d2",
-      "kind": "article",
-      "title": "迷宮を作り，シナリオを達成して得点を競う「ソーサリアン・ザ・ボードゲーム」，2027年1月発売。「ソーサリアン」生誕40周年記念作品",
-      "link": "https://www.4gamer.net/games/999/G999905/20261224034",
-      "snippet": "日本ファルコムは本日，アクションRPG「ソーサリアン」の生誕40周年を記念した対戦型ボードゲーム「ソーサリアン・ザ・ボードゲーム」を2027年1月に発売すると発表した。迷宮タイルを並べてシナリオの達成を目指し，得点を競う作品で，秘蔵アレンジ曲を収録した音楽CDが付属する。",
-      "timestamp": 1798108623000,
-      "sourceId": "4gamer",
-      "sourceName": "4Gamer.net",
-      "sources": [
-        {
-          "name": "4Gamer.net",
-          "link": "https://www.4gamer.net/games/999/G999905/20261224034"
-        }
-      ],
-      "categories": [
-        "ニュース",
-        "新作"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "ソーサリアン・ザ・ボードゲーム",
-        "ソーサリアン"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "1474d48504777c2b3263",
-      "kind": "article",
-      "title": "「プロセカ」，「HAPPY ANNIVERSARY 鏡音リン・鏡音レン 2026」を開催",
-      "link": "https://www.4gamer.net/games/476/G047609/20261224035",
-      "snippet": "",
-      "timestamp": 1798108623000,
-      "sourceId": "4gamer",
-      "sourceName": "4Gamer.net",
-      "sources": [
-        {
-          "name": "4Gamer.net",
-          "link": "https://www.4gamer.net/games/476/G047609/20261224035"
-        }
-      ],
-      "categories": [
-        "ニュース"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "プロセカ",
-        "HAPPY ANNIVERSARY 鏡音リン・鏡音レン 2026"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "78027b08a238cc01f7d6",
-      "kind": "article",
-      "title": "『白銀の城』新アプデで、「ロード演出」がキャラ画面からも撤廃。マップに続いてサクサク化進む",
-      "link": "https://automaton-media.com/articles/newsjp/20261224-486962",
-      "snippet": "Elementaは12月24日、『白銀の城』のアップデートを実施した。",
-      "timestamp": 1798108169000,
-      "sourceId": "automaton",
-      "sourceName": "AUTOMATON",
-      "sources": [
-        {
-          "name": "AUTOMATON",
-          "link": "https://automaton-media.com/articles/newsjp/20261224-486962"
-        }
-      ],
-      "categories": [
-        "ニュース"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "白銀の城",
-        "ロード演出"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "7817bfc060839dd54f8c",
-      "kind": "article",
-      "title": "パーティ構築型ローグライク「Vivid World」，Switch2/Switch版を本日発売。宝石になった仲間を集め，オートバトルで冥界のダンジョンに挑む",
-      "link": "https://www.4gamer.net/games/070/G107002/20261224032",
-      "snippet": "アソビズムは本日，「VividWorld」のSwitch2/Switch版を発売した。本作は，「ビビッドナイト」の続編にあたるパーティ構築型ローグライクで，PC版は2025年11月に発売されている。プレイヤーは，宝石になった仲間を売り買いし，合体させて強化しながら，入るたびに構造が変わるダンジョンに挑む。",
-      "timestamp": 1798108095000,
-      "sourceId": "4gamer",
-      "sourceName": "4Gamer.net",
-      "sources": [
-        {
-          "name": "4Gamer.net",
-          "link": "https://www.4gamer.net/games/070/G107002/20261224032"
-        }
-      ],
-      "categories": [
-        "ニュース",
-        "新作"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "Vivid World"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "a53930b805fbc1660526",
-      "kind": "article",
-      "title": "Steam協力マルチ対応“絡まりケーブル”解消ゲーム『Untangle The Internet』来年1月14日配信へ。なんでここまで絡まった、地獄の現場で追求する配線美",
-      "link": "https://automaton-media.com/articles/newsjp/20261224-486952",
-      "snippet": "Loudboxは12月24日、ケーブル配線インクリメンタルゲーム『Untangle The Internet』を2027年1月13日に配信すると発表した。",
-      "timestamp": 1798107010000,
-      "sourceId": "automaton",
-      "sourceName": "AUTOMATON",
-      "sources": [
-        {
-          "name": "AUTOMATON",
-          "link": "https://automaton-media.com/articles/newsjp/20261224-486952"
-        }
-      ],
-      "categories": [
-        "ニュース"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "Untangle The Internet"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "30d08882a64163412562",
-      "kind": "article",
-      "title": "10代女性の約85％に「推し」がいる。全国の15〜59歳の男女を対象にNTTドコモが「推し活」に関する調査を実施",
-      "link": "https://www.4gamer.net/games/999/G999905/20261224029",
-      "snippet": "NTTドコモのモバイル社会研究所は本日（2026年12月24日），「推し活」に関する調査結果を公開した。調査によると，15〜59歳の男女のうち，自分の「推し」がいる人は44.8％だった。年代別では10代が75.8％と最も高く，特に10代女性は84.6％に達している。",
-      "timestamp": 1798105750000,
-      "sourceId": "4gamer",
-      "sourceName": "4Gamer.net",
-      "sources": [
-        {
-          "name": "4Gamer.net",
-          "link": "https://www.4gamer.net/games/999/G999905/20261224029"
-        }
-      ],
-      "categories": [
-        "ニュース"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "推し",
-        "推し活"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "09d2971646714d0cb217",
-      "kind": "article",
-      "title": "「イントゥ・ザ・デッド：ダーケスト・デイズ」，6組12人の主人公やシェルター運営を紹介。物資が限られた街からの脱出を目指す",
-      "link": "https://www.4gamer.net/games/034/G103463/20261224030",
-      "snippet": "スパイク・チュンソフトは，2027年3月12日に発売予定の「イントゥ・ザ・デッド：ダーケスト・デイズ」の最新情報を公開した。主人公は，異なる能力や固有の物語を持つ6組12人だ。ゾンビがあふれる街での物資調達や，生存者に仕事を割り当てるシェルター運営といった仕組みが明らかになった。",
-      "timestamp": 1798105674000,
-      "sourceId": "4gamer",
-      "sourceName": "4Gamer.net",
-      "sources": [
-        {
-          "name": "4Gamer.net",
-          "link": "https://www.4gamer.net/games/034/G103463/20261224030"
-        }
-      ],
-      "categories": [
-        "ニュース"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "イントゥ・ザ・デッド：ダーケスト・デイズ"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "95aad68c4c32813114fc",
-      "kind": "article",
-      "title": "ゲームで敵から必死に逃げるのは不快……と思いきや「楽しい」可能性示す研究結果。敵が迫るほど“内心ノリノリ”か",
-      "link": "https://automaton-media.com/articles/newsjp/20261224-486910",
-      "snippet": "条件によっては、むしろ逃走時にポジティブな感情が強まっている可能性があるという。",
-      "timestamp": 1798104930000,
-      "sourceId": "automaton",
-      "sourceName": "AUTOMATON",
-      "sources": [
-        {
-          "name": "AUTOMATON",
-          "link": "https://automaton-media.com/articles/newsjp/20261224-486910"
-        }
-      ],
-      "categories": [
-        "ニュース"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "楽しい"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "b88625b3c311a5942a22",
-      "kind": "article",
-      "title": "精密エイムが求められる2Dガンアクション「Project Revenant」，PS5向け体験版の配信がスタート",
-      "link": "https://www.4gamer.net/games/070/G107001/20261224027",
-      "snippet": "MAYFLYは本日（2026年12月24日），開発中の2D横スクロールガンアクション「ProjectRevenant」のPS5向け体験版をPlayStationStoreで配信開始した。",
-      "timestamp": 1798103884000,
-      "sourceId": "4gamer",
-      "sourceName": "4Gamer.net",
-      "sources": [
-        {
-          "name": "4Gamer.net",
-          "link": "https://www.4gamer.net/games/070/G107001/20261224027"
-        }
-      ],
-      "categories": [
-        "ニュース"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "Project Revenant"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "12d4213d165c452bc36d",
-      "kind": "article",
-      "title": "任天堂，AIによる画像認識技術に長けたPUXの連結子会社化を発表。「ポケットモンスター X・Y」などに画像認識エンジン「FaceU」を提供している会社",
-      "link": "https://www.4gamer.net/games/999/G999905/20261224026",
-      "snippet": "任天堂は本日，ソフトウェア開発会社PUXを2027年4月に連結子会社化すると発表した。PUXはAIを活用した画像認識技術に強みを持ち，「ポケットモンスターX・Y」などに画像認識エンジン「FaceU」を提供している。",
-      "timestamp": 1798103542000,
-      "sourceId": "4gamer",
-      "sourceName": "4Gamer.net",
-      "sources": [
-        {
-          "name": "4Gamer.net",
-          "link": "https://www.4gamer.net/games/999/G999905/20261224026"
-        }
-      ],
-      "categories": [
-        "ニュース",
-        "新作"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "ポケットモンスター X・Y",
-        "FaceU"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "66f4ad11b1aec48bf127",
-      "kind": "article",
-      "title": "育成シミュレーション「グリザイア 集結の百果」，スマホ向けにリリース。初代主人公の娘を名乗る6人の少女が，20年後の未来から現れる",
-      "link": "https://www.4gamer.net/games/037/G103778/20261224023",
-      "snippet": "CLYREは本日，スマートフォンアプリ「グリザイア集結の百果」のAndroid版をリリースした。iOS版は12月21日から配信されている。本作は，「グリザイア」シリーズの歴代キャラクターが集う育成シミュレーションゲームだ。すごろく形式のトレーニングでキャラクターを育て，5人を選んでバトルに挑む。",
-      "timestamp": 1798103222000,
-      "sourceId": "4gamer",
-      "sourceName": "4Gamer.net",
-      "sources": [
-        {
-          "name": "4Gamer.net",
-          "link": "https://www.4gamer.net/games/037/G103778/20261224023"
-        }
-      ],
-      "categories": [
-        "ニュース",
-        "新作"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "グリザイア 集結の百果"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "05541bd9e1520b88bf61",
-      "kind": "article",
-      "title": "自分の台詞と行動で運命を切り拓く。自由入力で物語を動かせる対話型ストーリーアプリ「ISEKAI ZERO」の遊び方を教えます【PR】",
-      "link": "https://www.4gamer.net/games/068/G106818/20261215036",
-      "snippet": "用意された選択肢から答えを選ぶのではなく，主人公の台詞や行動を日本語で自由に入力して物語を楽しめる。対話型ストーリー（AIロールプレイ）アプリ「ISEKAIZERO」の基本的な遊び方，入力によって変わる会話，そして注目の作品では「どんな役になって，何を体験できるか」をまとめて紹介しよう。",
-      "timestamp": 1798102800000,
-      "sourceId": "4gamer",
-      "sourceName": "4Gamer.net",
-      "sources": [
-        {
-          "name": "4Gamer.net",
-          "link": "https://www.4gamer.net/games/068/G106818/20261215036"
-        }
-      ],
-      "categories": [
-        "ニュース"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "ISEKAI ZERO"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "e58546a5e01a458e6ba9",
-      "kind": "article",
-      "title": "「ドラゴンボールZ」のトランプ全6種がクラウドファンディング中。香港のTCCが公式ライセンス取得をアナウンス",
-      "link": "https://www.4gamer.net/games/999/G999905/20261224024",
-      "snippet": "香港のトランプメーカーTCCは，公式ライセンスを取得したとする「ドラゴンボールZ」のトランプ「DragonBallZPlayingCards」のクラウドファンディングを実施している。期間は2027年1月4日23：58まで。悟空の変身やアニメの名シーン，フリーザ編などをテーマとした全6種が用意される。",
-      "timestamp": 1798102687000,
-      "sourceId": "4gamer",
-      "sourceName": "4Gamer.net",
-      "sources": [
-        {
-          "name": "4Gamer.net",
-          "link": "https://www.4gamer.net/games/999/G999905/20261224024"
-        }
-      ],
-      "categories": [
-        "ニュース"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "ドラゴンボールZ"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "ff1e80443747a164fb80",
-      "kind": "article",
-      "title": "ゲーマー生活快適化デバイス「Stream Deck」が最大17％オフセール中、Amazonにて。新アプデで“AI連携”に対応、面倒だった設定も全部おまかせ",
-      "link": "https://automaton-media.com/articles/newsjp/20261224-486937",
-      "snippet": "Elgatoは12月23日、Amazonにて「年末セール」を開始した。2027年1月3日まで、Stream Deckを始めとしたElgato製品が割引価格で購入できる。",
-      "timestamp": 1798102636000,
-      "sourceId": "automaton",
-      "sourceName": "AUTOMATON",
-      "sources": [
-        {
-          "name": "AUTOMATON",
-          "link": "https://automaton-media.com/articles/newsjp/20261224-486937"
-        }
-      ],
-      "categories": [
-        "ニュース",
-        "セール"
-      ],
-      "offerType": "sale-reported",
-      "gameTitles": [
-        "Stream Deck"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "8cf1cd1f7c195d7c231a",
-      "kind": "article",
-      "title": "ホロライブ「一伊那尓栖」コラボデザインのピラーレスPCケースやキーキャップ＆マウスパッドの第2次予約受付がスタート",
-      "link": "https://www.4gamer.net/games/999/G999902/20261224022",
-      "snippet": "2026年12月24日，リンクスインターナショナルは，「ホロライブ」所属の一伊那尓栖さんと，PC周辺機器メーカーのHYTEがコラボしたPCケース「HYTEY70TINinomaeIna'nis」および，キーキャップ＆マウスパッドのセットの第2次予約受付を開始した。",
-      "timestamp": 1798101768000,
-      "sourceId": "4gamer",
-      "sourceName": "4Gamer.net",
-      "sources": [
-        {
-          "name": "4Gamer.net",
-          "link": "https://www.4gamer.net/games/999/G999902/20261224022"
-        }
-      ],
-      "categories": [
-        "ニュース"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "一伊那尓栖"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "a808f607458f74d5ad90",
-      "kind": "article",
-      "title": "Nintendo Switch 2/Switch向けセール、約730本の大量追加。Switch 2版『ヒューマン フォール フラット』が初セール、『HADES II』『Unrailed 2』が最安値級などいろいろお安い",
-      "link": "https://automaton-media.com/articles/newsjp/20261224-486908",
-      "snippet": "ニンテンドーeショップにて12月24日、Nintendo Switch 2/Nintendo Switch向けタイトルの新たなセールが開始された。対象タイトルは約730本。",
-      "timestamp": 1798098948000,
-      "sourceId": "automaton",
-      "sourceName": "AUTOMATON",
-      "sources": [
-        {
-          "name": "AUTOMATON",
-          "link": "https://automaton-media.com/articles/newsjp/20261224-486908"
-        }
-      ],
-      "categories": [
-        "ニュース",
-        "セール"
-      ],
-      "offerType": "sale-reported",
-      "gameTitles": [
-        "ヒューマン フォール フラット",
-        "HADES II",
-        "Unrailed 2"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "75fdaa8a53beea45f0a9",
-      "kind": "article",
-      "title": "梶裕貴さんプロデュース“推しの声のキャラ”と自由会話AIアプリ「HAPPY RAT」アプデで刷新、会話がより自然に。堀江由衣さんなども演じるモフモフ動物たちが感情豊かに進化",
-      "link": "https://automaton-media.com/articles/newsjp/20261224-486924",
-      "snippet": "SpiralAIは12月23日、会話形AIアプリ「HAPPY RAT」にアップデートを実施した。",
-      "timestamp": 1798098045000,
-      "sourceId": "automaton",
-      "sourceName": "AUTOMATON",
-      "sources": [
-        {
-          "name": "AUTOMATON",
-          "link": "https://automaton-media.com/articles/newsjp/20261224-486924"
-        }
-      ],
-      "categories": [
-        "ニュース"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "HAPPY RAT"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "e85f8d237f08ad67ff52",
-      "kind": "article",
-      "title": "今年Steamでリリースされた新作ゲーム3万5000本のうち、“10本に1本”がインクリメンタルの模様。「数を増やすゲーム」の数も増えまくる",
-      "link": "https://automaton-media.com/articles/newsjp/20261224-486881",
-      "snippet": "2026年にSteamでリリースされたゲームは3万5000本超のうち、10本に1本はインクリメンタルゲームだ。",
-      "timestamp": 1798096593000,
-      "sourceId": "automaton",
-      "sourceName": "AUTOMATON",
-      "sources": [
-        {
-          "name": "AUTOMATON",
-          "link": "https://automaton-media.com/articles/newsjp/20261224-486881"
-        }
-      ],
-      "categories": [
-        "ニュース",
-        "新作"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "数を増やすゲーム"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "0c80813c4357c8ded199",
-      "kind": "article",
-      "title": "『ウィザードリィVI 禁断の魔筆』Steam移植版、“選べる冒険モード”など新要素お披露目。味わいそのまま、ちゃんと現代仕様に",
-      "link": "https://automaton-media.com/articles/newsjp/20261224-486898",
-      "snippet": "ドリコムは12月24日、2027年の発売を予定している『ウィザードリィVI 禁断の魔筆』のPC（Steam）向け復刻版の続報を公開した。",
-      "timestamp": 1798094255000,
-      "sourceId": "automaton",
-      "sourceName": "AUTOMATON",
-      "sources": [
-        {
-          "name": "AUTOMATON",
-          "link": "https://automaton-media.com/articles/newsjp/20261224-486898"
-        }
-      ],
-      "categories": [
-        "ニュース"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "ウィザードリィVI 禁断の魔筆"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "cac742f8bb7477b8f878",
-      "kind": "article",
-      "title": "『GTA6』、パッケージ版が早くもプレミア化の兆し。“コード使用済み”ですら3000円で売られる",
-      "link": "https://automaton-media.com/articles/newsjp/20261224-486889",
-      "snippet": "『グランド・セフト・オートVI（GTA6）』のPS5パッケージ版が、フリマサイトにて早くも通常価格よりも高額で出品されていることが話題となっている。",
-      "timestamp": 1798090469000,
-      "sourceId": "automaton",
-      "sourceName": "AUTOMATON",
-      "sources": [
-        {
-          "name": "AUTOMATON",
-          "link": "https://automaton-media.com/articles/newsjp/20261224-486889"
-        }
-      ],
-      "categories": [
-        "ニュース"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "GTA6"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "3ef4921a7fe07403c6b7",
-      "kind": "article",
-      "title": "NVIDIAグラボの“SSD酷使”不具合、今度は「NVIDIA アプリ」で発生中とのユーザー報告。知らぬ間に消耗してるかも",
-      "link": "https://automaton-media.com/articles/newsjp/20261224-486873",
-      "snippet": "「NVIDIA Overlay」を起動するたびに、SSDに大量のデータが書き込まれる不具合が生じている可能性があると、ユーザーから報告されている。",
-      "timestamp": 1798087311000,
-      "sourceId": "automaton",
-      "sourceName": "AUTOMATON",
-      "sources": [
-        {
-          "name": "AUTOMATON",
-          "link": "https://automaton-media.com/articles/newsjp/20261224-486873"
-        }
-      ],
-      "categories": [
-        "ニュース"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "NVIDIA アプリ"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "cfb760a31a5753165572",
-      "kind": "article",
-      "title": "NURO 光が“ラグを抑える”新サービス「ゲーミングルーター」提供開始。家庭内の通信“渋滞”を緩和しつつ、ボイチャや対戦の接続トラブルも低減",
-      "link": "https://automaton-media.com/articles/newsjp/20261224-486867",
-      "snippet": "ソニーネットワークコミュニケーションズは12月22日、同社が提供する光回線サービス「NURO光」のオプションサービスとして「ゲーミングルーター」の提供を開始した。",
-      "timestamp": 1798086663000,
-      "sourceId": "automaton",
-      "sourceName": "AUTOMATON",
-      "sources": [
-        {
-          "name": "AUTOMATON",
-          "link": "https://automaton-media.com/articles/newsjp/20261224-486867"
-        }
-      ],
-      "categories": [
-        "ニュース"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "ゲーミングルーター"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "5b18c8d9da75e92ca3a2",
-      "kind": "article",
-      "title": "人気ケモミミパン屋アクション『アルタ』Switch/PS5パッケージ版発売。レースや“温泉”も実装された充実もふもふ生活、リアルで愛でれる特典付き豪華版も",
-      "link": "https://automaton-media.com/articles/newsjp/20261224-486858",
-      "snippet": "グラビティゲームアライズ株式会社は12月24日、FromDawn Gamesが手がける『Aeruta（アルタ）』のNintendo Switch/PS5向けパッケージ版を発売した。",
-      "timestamp": 1798084937000,
-      "sourceId": "automaton",
-      "sourceName": "AUTOMATON",
-      "sources": [
-        {
-          "name": "AUTOMATON",
-          "link": "https://automaton-media.com/articles/newsjp/20261224-486858"
-        }
-      ],
-      "categories": [
-        "ニュース",
-        "話題",
-        "新作"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "アルタ"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "da1286975ddcb99237d8",
-      "kind": "article",
-      "title": "往年のTRPGセッションツール「どどんとふ」、“リメイク版”として復活。Flashとともに消えた老舗サービスが蘇る",
-      "link": "https://automaton-media.com/articles/newsjp/20261224-486852",
-      "snippet": "たいたい竹流氏は12月24日、リメイク版「どどんとふ２」を公開した。従来の「どどんとふ」と同様のUIを備えたクラシックモードと、「ふに」の名で現代風に一新されたモダンモードの2モードを備えている。",
-      "timestamp": 1798084000000,
-      "sourceId": "automaton",
-      "sourceName": "AUTOMATON",
-      "sources": [
-        {
-          "name": "AUTOMATON",
-          "link": "https://automaton-media.com/articles/newsjp/20261224-486852"
-        }
-      ],
-      "categories": [
-        "ニュース"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "どどんとふ"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "fcb9b298a666eada943e",
-      "kind": "article",
-      "title": "セガサターンの“盤面傾け”落ちものパズル『モンスタースライダー』が約30年ぶりに復活、Steamで配信開始。「ソースコードが見つかったから」始まった復刻、勢い余って新要素いっぱい",
-      "link": "https://automaton-media.com/articles/newsjp/20261224-486844",
-      "snippet": "ダットジャパンは12月24日、『モンスタースライダーRE』を発売した。",
-      "timestamp": 1798082479000,
-      "sourceId": "automaton",
-      "sourceName": "AUTOMATON",
-      "sources": [
-        {
-          "name": "AUTOMATON",
-          "link": "https://automaton-media.com/articles/newsjp/20261224-486844"
-        }
-      ],
-      "categories": [
-        "ニュース",
-        "新作"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "モンスタースライダー",
-        "ソースコードが見つかったから"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "7013d0d04211bbc19473",
-      "kind": "article",
-      "title": "「マルウェア入りMod」相次ぐSteamワークショップ、人気ポテトローグライク『Brotato』も被害に。新規投稿を一時凍結、 今後のModは“審査制”に移行",
-      "link": "https://automaton-media.com/articles/newsjp/brotato-20261224-486833",
-      "snippet": "Evil Empireは12月23日、『Brotato』について、Steamワークショップが一時的に停止されていると発表した。いわゆる“マルウェア入りMod”の増加によるもので、今後は審査制を採るようだ。",
-      "timestamp": 1798077181000,
-      "sourceId": "automaton",
-      "sourceName": "AUTOMATON",
-      "sources": [
-        {
-          "name": "AUTOMATON",
-          "link": "https://automaton-media.com/articles/newsjp/brotato-20261224-486833"
-        }
-      ],
-      "categories": [
-        "ニュース",
-        "話題"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "マルウェア入りMod",
-        "Brotato"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
       "relatedAppIds": []
     },
     {
@@ -2530,38 +2560,7 @@
       "saleInfo": null,
       "eventPeriod": null,
       "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
-      "relatedAppIds": []
-    },
-    {
-      "id": "a7defca4c987ae82bd66",
-      "kind": "article",
-      "title": "現代兵器戦略シム『大戦略SSB2』は来年も毎月アプデ、1月に新マップ2つ登場。“ゲリラ戦”がカギの「エチオピア」シナリオマップ、極寒の「北極海周辺」フリーマップ実装へ",
-      "link": "https://automaton-media.com/articles/newsjp/20261224-486805",
-      "snippet": "システムソフト・ベータは12月24日、戦略シム『大戦略SSB2』向けのアップデートを2027年1月28日に配信することを発表した。",
-      "timestamp": 1798066806000,
-      "sourceId": "automaton",
-      "sourceName": "AUTOMATON",
-      "sources": [
-        {
-          "name": "AUTOMATON",
-          "link": "https://automaton-media.com/articles/newsjp/20261224-486805"
-        }
-      ],
-      "categories": [
-        "ニュース"
-      ],
-      "offerType": null,
-      "gameTitles": [
-        "大戦略SSB2",
-        "エチオピア",
-        "北極海周辺"
-      ],
-      "releaseDate": null,
-      "saleInfo": null,
-      "eventPeriod": null,
-      "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
       "relatedAppIds": []
     },
     {
@@ -2588,7 +2587,7 @@
       "saleInfo": null,
       "eventPeriod": null,
       "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
       "relatedAppIds": []
     },
     {
@@ -2615,7 +2614,7 @@
       "saleInfo": null,
       "eventPeriod": null,
       "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
       "relatedAppIds": []
     },
     {
@@ -2642,7 +2641,7 @@
       "saleInfo": null,
       "eventPeriod": null,
       "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
       "relatedAppIds": []
     },
     {
@@ -2669,7 +2668,7 @@
       "saleInfo": null,
       "eventPeriod": null,
       "aiSummary": null,
-      "fetchedAt": "2026-12-25T00:24:38.643Z",
+      "fetchedAt": "2026-12-26T00:18:13.662Z",
       "relatedAppIds": []
     }
   ],
@@ -2686,7 +2685,7 @@
       "categories": [
         "イベント"
       ],
-      "fetchedAt": "2026-12-25T00:24:38.643Z"
+      "fetchedAt": "2026-12-26T00:18:13.662Z"
     },
     {
       "id": "event-f2f1c956ad7b299b3192",
@@ -2700,7 +2699,7 @@
       "categories": [
         "イベント"
       ],
-      "fetchedAt": "2026-12-25T00:24:38.643Z"
+      "fetchedAt": "2026-12-26T00:18:13.662Z"
     },
     {
       "id": "event-b30c6e9dcc01cfda70f6",
@@ -2714,7 +2713,7 @@
       "categories": [
         "イベント"
       ],
-      "fetchedAt": "2026-12-25T00:24:38.643Z"
+      "fetchedAt": "2026-12-26T00:18:13.662Z"
     },
     {
       "id": "event-d66604090c7f4a7793e5",
@@ -2728,7 +2727,7 @@
       "categories": [
         "イベント"
       ],
-      "fetchedAt": "2026-12-25T00:24:38.643Z"
+      "fetchedAt": "2026-12-26T00:18:13.662Z"
     },
     {
       "id": "event-2ce918bf9f62cdfc47e4",
@@ -2742,7 +2741,7 @@
       "categories": [
         "イベント"
       ],
-      "fetchedAt": "2026-12-25T00:24:38.643Z"
+      "fetchedAt": "2026-12-26T00:18:13.662Z"
     },
     {
       "id": "event-f6764dfaefa802475b21",
@@ -2756,7 +2755,7 @@
       "categories": [
         "イベント"
       ],
-      "fetchedAt": "2026-12-25T00:24:38.643Z"
+      "fetchedAt": "2026-12-26T00:18:13.662Z"
     },
     {
       "id": "event-dc2796f8835e1415bc18",
@@ -2770,7 +2769,7 @@
       "categories": [
         "イベント"
       ],
-      "fetchedAt": "2026-12-25T00:24:38.643Z"
+      "fetchedAt": "2026-12-26T00:18:13.662Z"
     },
     {
       "id": "event-1a19f132977af5347bee",
@@ -2784,7 +2783,7 @@
       "categories": [
         "イベント"
       ],
-      "fetchedAt": "2026-12-25T00:24:38.643Z"
+      "fetchedAt": "2026-12-26T00:18:13.662Z"
     },
     {
       "id": "event-aab1dfd3dc40211b0d92",
@@ -2798,7 +2797,7 @@
       "categories": [
         "イベント"
       ],
-      "fetchedAt": "2026-12-25T00:24:38.643Z"
+      "fetchedAt": "2026-12-26T00:18:13.662Z"
     },
     {
       "id": "event-ab6a1c6a414e4182eddb",
@@ -2812,7 +2811,7 @@
       "categories": [
         "イベント"
       ],
-      "fetchedAt": "2026-12-25T00:24:38.643Z"
+      "fetchedAt": "2026-12-26T00:18:13.662Z"
     },
     {
       "id": "event-e0a8db09e332debd6308",
@@ -2826,7 +2825,7 @@
       "categories": [
         "イベント"
       ],
-      "fetchedAt": "2026-12-25T00:24:38.643Z"
+      "fetchedAt": "2026-12-26T00:18:13.662Z"
     },
     {
       "id": "event-b700276d1bfa8412d679",
@@ -2840,7 +2839,7 @@
       "categories": [
         "イベント"
       ],
-      "fetchedAt": "2026-12-25T00:24:38.643Z"
+      "fetchedAt": "2026-12-26T00:18:13.662Z"
     },
     {
       "id": "event-fdeac0588ae24dec95a8",
@@ -2854,7 +2853,7 @@
       "categories": [
         "イベント"
       ],
-      "fetchedAt": "2026-12-25T00:24:38.643Z"
+      "fetchedAt": "2026-12-26T00:18:13.662Z"
     },
     {
       "id": "event-e1cd2fc1bf1f38f1b85e",
@@ -2868,7 +2867,7 @@
       "categories": [
         "イベント"
       ],
-      "fetchedAt": "2026-12-25T00:24:38.643Z"
+      "fetchedAt": "2026-12-26T00:18:13.662Z"
     },
     {
       "id": "event-caa45840eef277ca8b7d",
@@ -2882,7 +2881,21 @@
       "categories": [
         "イベント"
       ],
-      "fetchedAt": "2026-12-25T00:24:38.643Z"
+      "fetchedAt": "2026-12-26T00:18:13.662Z"
+    },
+    {
+      "id": "event-761d07d84b637e7a7ab4",
+      "kind": "event",
+      "title": "Steam Summer Sale 2027",
+      "startDate": "2027-06-24",
+      "endDate": "2027-07-08",
+      "dateBasis": "Steam公式の掲載日付（現地日付）",
+      "link": "https://partner.steamgames.com/doc/marketing/upcoming_events",
+      "sourceName": "Steamworks公式",
+      "categories": [
+        "イベント"
+      ],
+      "fetchedAt": "2026-12-26T00:18:13.662Z"
     }
   ],
   "sources": [
@@ -2891,21 +2904,21 @@
       "name": "4Gamer.net",
       "status": "ok",
       "count": 20,
-      "fetchedAt": "2026-12-25T00:24:38.643Z"
+      "fetchedAt": "2026-12-26T00:18:13.662Z"
     },
     {
       "id": "automaton",
       "name": "AUTOMATON",
       "status": "ok",
       "count": 20,
-      "fetchedAt": "2026-12-25T00:24:38.643Z"
+      "fetchedAt": "2026-12-26T00:18:13.662Z"
     },
     {
       "id": "steam-news",
       "name": "Steam公式",
       "status": "ok",
       "count": 5,
-      "fetchedAt": "2026-12-25T00:24:38.643Z"
+      "fetchedAt": "2026-12-26T00:18:13.662Z"
     },
     {
       "id": "steam",
@@ -2913,15 +2926,15 @@
       "status": "partial",
       "count": 31,
       "detailErrors": 0,
-      "reviewErrors": 25,
-      "fetchedAt": "2026-12-25T00:24:38.643Z"
+      "reviewErrors": 23,
+      "fetchedAt": "2026-12-26T00:18:13.662Z"
     },
     {
       "id": "steam-calendar",
       "name": "Steam公式日程",
       "status": "ok",
-      "count": 15,
-      "fetchedAt": "2026-12-25T00:24:38.643Z"
+      "count": 16,
+      "fetchedAt": "2026-12-26T00:18:13.662Z"
     }
   ],
   "ai": {
